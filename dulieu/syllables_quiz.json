@@ -1,0 +1,1112 @@
+[
+    {
+        "id": "03a54683-9544-4c35-b11b-45744f4e8d42",
+        "question_syllable": "ề",
+        "correct_answer": "ề",
+        "option1": "ề",
+        "option2": "ể",
+        "option3": "ế",
+        "option4": "ệ",
+        "audio_url": "audio/ghepvan_audio/123.m4a"
+    },
+    {
+        "id": "05bc43b2-c569-4819-be0b-e5ebcfe647d2",
+        "question_syllable": "uôm",
+        "correct_answer": "uôm",
+        "option1": "uôm",
+        "option2": "um",
+        "option3": "ôm",
+        "option4": "ươm",
+        "audio_url": "audio/ghepvan_audio/76.m4a"
+    },
+    {
+        "id": "071c86c8-5238-4707-a439-3a21f3010195",
+        "question_syllable": "iêu",
+        "correct_answer": "iêu",
+        "option1": "iêu",
+        "option2": "êu",
+        "option3": "iên",
+        "option4": "iêu",
+        "audio_url": "audio/ghepvan_audio/96.m4a"
+    },
+    {
+        "id": "099bc77b-19e4-4681-a970-2e7d01e11083",
+        "question_syllable": "on",
+        "correct_answer": "on",
+        "option1": "on",
+        "option2": "ôn",
+        "option3": "un",
+        "option4": "an",
+        "audio_url": "audio/ghepvan_audio/42.m4a"
+    },
+    {
+        "id": "0ad97275-ecc0-4765-849f-c159028654c3",
+        "question_syllable": "ot",
+        "correct_answer": "ot",
+        "option1": "ốt",
+        "option2": "ợt",
+        "option3": "ợt",
+        "option4": "ot",
+        "audio_url": "audio/ghepvan_audio/114.m4a"
+    },
+    {
+        "id": "0ed2672f-6ced-48c2-ba3d-abddad3afc70",
+        "question_syllable": "uyết",
+        "correct_answer": "uyết",
+        "option1": "uất",
+        "option2": "uyết",
+        "option3": "uốt",
+        "option4": "uết",
+        "audio_url": "audio/ghepvan_audio/120.m4a"
+    },
+    {
+        "id": "1047fc11-acee-40bc-8316-54b2571ca7cb",
+        "question_syllable": "ọc",
+        "correct_answer": "ọc",
+        "option1": "óc",
+        "option2": "ức",
+        "option3": "ọc",
+        "option4": "ốc",
+        "audio_url": "audio/ghepvan_audio/111.m4a"
+    },
+    {
+        "id": "116bd01d-18a1-4f22-a93e-e2ef2460e4a1",
+        "question_syllable": "ốt",
+        "correct_answer": "ốt",
+        "option1": "ợt",
+        "option2": "ót",
+        "option3": "ốt",
+        "option4": "ợt",
+        "audio_url": "audio/ghepvan_audio/115.m4a"
+    },
+    {
+        "id": "15ed5d2c-bd47-43e0-a8bf-cc9cfdc44206",
+        "question_syllable": "uôi",
+        "correct_answer": "uôi",
+        "option1": "uôi",
+        "option2": "ui",
+        "option3": "uơi",
+        "option4": "iôi",
+        "audio_url": "audio/ghepvan_audio/98.m4a"
+    },
+    {
+        "id": "19de75d9-0c44-4114-864d-1106fe020444",
+        "question_syllable": "uây",
+        "correct_answer": "uây",
+        "option1": "uây",
+        "option2": "uay",
+        "option3": "ây",
+        "option4": "uy",
+        "audio_url": "audio/ghepvan_audio/97.m4a"
+    },
+    {
+        "id": "1af8734a-b24d-444b-8e0c-705a4294dd1a",
+        "question_syllable": "iêu",
+        "correct_answer": "iêu",
+        "option1": "iêu",
+        "option2": "yêng",
+        "option3": "yên",
+        "option4": "iên",
+        "audio_url": "audio/ghepvan_audio/40.m4a"
+    },
+    {
+        "id": "1bf54568-d496-4d87-bba1-c92542fa57a8",
+        "question_syllable": "iêm",
+        "correct_answer": "iêm",
+        "option1": "iêm",
+        "option2": "yêm",
+        "option3": "im",
+        "option4": "êm",
+        "audio_url": "audio/ghepvan_audio/35.m4a"
+    },
+    {
+        "id": "1cad6523-90a8-4848-a789-a63b71ace0ed",
+        "question_syllable": "ất",
+        "correct_answer": "ất",
+        "option1": "ăt",
+        "option2": "ất",
+        "option3": "ắc",
+        "option4": "ặp",
+        "audio_url": "audio/ghepvan_audio/105.m4a"
+    },
+    {
+        "id": "1cdeb013-084a-4ba0-9b47-ced4db44ee81",
+        "question_syllable": "oe",
+        "correct_answer": "oe",
+        "option1": "oe",
+        "option2": "e",
+        "option3": "o",
+        "option4": "eo",
+        "audio_url": "audio/ghepvan_audio/54.m4a"
+    },
+    {
+        "id": "200eb21d-4e02-4b55-a5f7-c8eed014f5f4",
+        "question_syllable": "êng",
+        "correct_answer": "êng",
+        "option1": "êng",
+        "option2": "eng",
+        "option3": "ang",
+        "option4": "ông",
+        "audio_url": "audio/ghepvan_audio/26.m4a"
+    },
+    {
+        "id": "2961e288-5ec5-488f-8874-d9c2da79540d",
+        "question_syllable": "êm",
+        "correct_answer": "êm",
+        "option1": "êm",
+        "option2": "em",
+        "option3": "âm",
+        "option4": "im",
+        "audio_url": "audio/ghepvan_audio/24.m4a"
+    },
+    {
+        "id": "29900b1c-57a3-417e-9b99-847dc4b1e4ac",
+        "question_syllable": "ương",
+        "correct_answer": "ương",
+        "option1": "ương",
+        "option2": "uông",
+        "option3": "ưng",
+        "option4": "ơng",
+        "audio_url": "audio/ghepvan_audio/87.m4a"
+    },
+    {
+        "id": "2f8699f2-3797-4285-b8ca-3f5d1896d2d9",
+        "question_syllable": "up",
+        "correct_answer": "up",
+        "option1": "up",
+        "option2": "ôp",
+        "option3": "ap",
+        "option4": "ăp",
+        "audio_url": "audio/ghepvan_audio/69.m4a"
+    },
+    {
+        "id": "3189dda2-94f1-4f5d-8be4-58d61f3dc5d7",
+        "question_syllable": "ưng",
+        "correct_answer": "ưng",
+        "option1": "ưng",
+        "option2": "ung",
+        "option3": "ông",
+        "option4": "ơng",
+        "audio_url": "audio/ghepvan_audio/82.m4a"
+    },
+    {
+        "id": "3437081b-589c-40d8-ac7c-3767b043c171",
+        "question_syllable": "oát",
+        "correct_answer": "oát",
+        "option1": "oát",
+        "option2": "ăt",
+        "option3": "oat",
+        "option4": "at",
+        "audio_url": "audio/ghepvan_audio/52.m4a"
+    },
+    {
+        "id": "38cb03a8-46a5-4b80-825e-d726c715e28e",
+        "question_syllable": "ịt",
+        "correct_answer": "ịt",
+        "option1": "ớt",
+        "option2": "ịt",
+        "option3": "ợt",
+        "option4": "ăt",
+        "audio_url": "audio/ghepvan_audio/116.m4a"
+    },
+    {
+        "id": "39d94de9-99c0-4a31-9de8-bee53db2122f",
+        "question_syllable": "ao",
+        "correct_answer": "ao",
+        "option1": "ao",
+        "option2": "áo",
+        "option3": "ạo",
+        "option4": "an",
+        "audio_url": "audio/ghepvan_audio/117.m4a"
+    },
+    {
+        "id": "3e3c4a27-8dec-4342-a368-d58d618921ea",
+        "question_syllable": "iếp",
+        "correct_answer": "iếp",
+        "option1": "iếp",
+        "option2": "iêt",
+        "option3": "iếc",
+        "option4": "yếp",
+        "audio_url": "audio/ghepvan_audio/37.m4a"
+    },
+    {
+        "id": "3e90db2d-2a8f-41c2-b24e-7bfcc109c009",
+        "question_syllable": "ôt",
+        "correct_answer": "ôt",
+        "option1": "ôt",
+        "option2": "ot",
+        "option3": "ât",
+        "option4": "ơt",
+        "audio_url": "audio/ghepvan_audio/60.m4a"
+    },
+    {
+        "id": "3efe8e0c-ba0b-47fa-9039-5b68867612c2",
+        "question_syllable": "en",
+        "correct_answer": "en",
+        "option1": "en",
+        "option2": "ên",
+        "option3": "in",
+        "option4": "an",
+        "audio_url": "audio/ghepvan_audio/20.m4a"
+    },
+    {
+        "id": "40806300-33e5-43f7-883a-45df87ac806f",
+        "question_syllable": "ap",
+        "correct_answer": "ap",
+        "option1": "ap",
+        "option2": "ắp",
+        "option3": "ăp",
+        "option4": "ép",
+        "audio_url": "audio/ghepvan_audio/6.m4a"
+    },
+    {
+        "id": "40f73a63-03bb-4ec0-aba2-7f388deb76bc",
+        "question_syllable": "ơng",
+        "correct_answer": "ơng",
+        "option1": "ơng",
+        "option2": "ông",
+        "option3": "ung",
+        "option4": "ang",
+        "audio_url": "audio/ghepvan_audio/63.m4a"
+    },
+    {
+        "id": "41f5ea65-b1dd-4b3b-b486-8212042160c2",
+        "question_syllable": "iêt",
+        "correct_answer": "iêt",
+        "option1": "iêt",
+        "option2": "iếp",
+        "option3": "yết",
+        "option4": "iếc",
+        "audio_url": "audio/ghepvan_audio/39.m4a"
+    },
+    {
+        "id": "43425ebd-3898-4a26-871b-3308534973d0",
+        "question_syllable": "ưt",
+        "correct_answer": "ưt",
+        "option1": "ưt",
+        "option2": "ut",
+        "option3": "ôt",
+        "option4": "ơt",
+        "audio_url": "audio/ghepvan_audio/84.m4a"
+    },
+    {
+        "id": "447dcb52-2d29-4fdc-9c3e-c88ca1430cab",
+        "question_syllable": "uât",
+        "correct_answer": "uât",
+        "option1": "uât",
+        "option2": "ất",
+        "option3": "ăt",
+        "option4": "uat",
+        "audio_url": "audio/ghepvan_audio/74.m4a"
+    },
+    {
+        "id": "47562e6a-ffc0-422f-82b3-31bf7b8f3191",
+        "question_syllable": "ong",
+        "correct_answer": "ong",
+        "option1": "ong",
+        "option2": "ông",
+        "option3": "ang",
+        "option4": "ung",
+        "audio_url": "audio/ghepvan_audio/43.m4a"
+    },
+    {
+        "id": "4772d5c2-6df0-46e3-8c12-11bd2d5c6577",
+        "question_syllable": "iếc",
+        "correct_answer": "iếc",
+        "option1": "iếc",
+        "option2": "iếp",
+        "option3": "iêt",
+        "option4": "iên",
+        "audio_url": "audio/ghepvan_audio/38.m4a"
+    },
+    {
+        "id": "48ea4d71-0450-4104-8830-0f6453929199",
+        "question_syllable": "ip",
+        "correct_answer": "ip",
+        "option1": "ip",
+        "option2": "ích",
+        "option3": "it",
+        "option4": "êp",
+        "audio_url": "audio/ghepvan_audio/33.m4a"
+    },
+    {
+        "id": "497579ed-ea33-4626-88b8-0cedbe6ecef2",
+        "question_syllable": "ep",
+        "correct_answer": "ep",
+        "option1": "ep",
+        "option2": "êt",
+        "option3": "êp",
+        "option4": "ăp",
+        "audio_url": "audio/ghepvan_audio/22.m4a"
+    },
+    {
+        "id": "49aef63f-408b-4f04-a717-73ccb39e8b69",
+        "question_syllable": "ếch",
+        "correct_answer": "ếch",
+        "option1": "ịch",
+        "option2": "ếch",
+        "option3": "ạch",
+        "option4": "ách",
+        "audio_url": "audio/ghepvan_audio/121.m4a"
+    },
+    {
+        "id": "4b0c5821-5797-46c2-9b6f-fed61be6a72c",
+        "question_syllable": "oai",
+        "correct_answer": "oai",
+        "option1": "oai",
+        "option2": "oi",
+        "option3": "oay",
+        "option4": "oa",
+        "audio_url": "audio/ghepvan_audio/47.m4a"
+    },
+    {
+        "id": "4c80ea26-f2ae-4eef-b670-9f311860622c",
+        "question_syllable": "ươu",
+        "correct_answer": "ươu",
+        "option1": "ươu",
+        "option2": "ưu",
+        "option3": "iêu",
+        "option4": "ueu",
+        "audio_url": "audio/ghepvan_audio/90.m4a"
+    },
+    {
+        "id": "55b3c57b-a1e2-431c-9bf1-4307ac7174dc",
+        "question_syllable": "an",
+        "correct_answer": "an",
+        "option1": "an",
+        "option2": "ăn",
+        "option3": "ân",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/3.m4a"
+    },
+    {
+        "id": "5678be58-80e2-4e46-b0d4-523c586061ff",
+        "question_syllable": "ên",
+        "correct_answer": "ên",
+        "option1": "ên",
+        "option2": "en",
+        "option3": "in",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/25.m4a"
+    },
+    {
+        "id": "5ac5f7fb-f8bb-47ec-987a-ff1a9c49c2b8",
+        "question_syllable": "eng",
+        "correct_answer": "eng",
+        "option1": "eng",
+        "option2": "ang",
+        "option3": "êng",
+        "option4": "ăng",
+        "audio_url": "audio/ghepvan_audio/21.m4a"
+    },
+    {
+        "id": "5bd531d5-5148-4ed1-940d-512a73bf95b3",
+        "question_syllable": "âm",
+        "correct_answer": "âm",
+        "option1": "âm",
+        "option2": "am",
+        "option3": "ơm",
+        "option4": "êm",
+        "audio_url": "audio/ghepvan_audio/14.m4a"
+    },
+    {
+        "id": "5bf9a125-1c88-4c87-a1f3-1cacee18523b",
+        "question_syllable": "ot",
+        "correct_answer": "ot",
+        "option1": "ot",
+        "option2": "ôt",
+        "option3": "ăt",
+        "option4": "ât",
+        "audio_url": "audio/ghepvan_audio/45.m4a"
+    },
+    {
+        "id": "5ec720dd-39d6-4713-adff-c89cac344585",
+        "question_syllable": "oac",
+        "correct_answer": "oac",
+        "option1": "oac",
+        "option2": "oát",
+        "option3": "oam",
+        "option4": "oach",
+        "audio_url": "audio/ghepvan_audio/46.m4a"
+    },
+    {
+        "id": "61ac0468-c6b7-4b61-8b34-daa2352db101",
+        "question_syllable": "ễ",
+        "correct_answer": "ễ",
+        "option1": "ệ",
+        "option2": "ể",
+        "option3": "ễ",
+        "option4": "ế",
+        "audio_url": "audio/ghepvan_audio/124.m4a"
+    },
+    {
+        "id": "62efd587-5e4e-48f6-84e0-eeb43dbf01f3",
+        "question_syllable": "ập",
+        "correct_answer": "ập",
+        "option1": "ạp",
+        "option2": "ặt",
+        "option3": "ập",
+        "option4": "ắt",
+        "audio_url": "audio/ghepvan_audio/109.m4a"
+    },
+    {
+        "id": "62fe2ed8-9be8-4c0f-a59b-4b44a4d4f39b",
+        "question_syllable": "uôt",
+        "correct_answer": "uôt",
+        "option1": "uôt",
+        "option2": "ut",
+        "option3": "ôt",
+        "option4": "ươt",
+        "audio_url": "audio/ghepvan_audio/79.m4a"
+    },
+    {
+        "id": "6798f453-27e8-4f7f-829c-521779ec0c4f",
+        "question_syllable": "et",
+        "correct_answer": "et",
+        "option1": "et",
+        "option2": "êt",
+        "option3": "ăt",
+        "option4": "it",
+        "audio_url": "audio/ghepvan_audio/23.m4a"
+    },
+    {
+        "id": "6a1b65cd-0ed5-407b-83db-65faa65db00d",
+        "question_syllable": "ươn",
+        "correct_answer": "ươn",
+        "option1": "ươn",
+        "option2": "uôn",
+        "option3": "ưn",
+        "option4": "ôn",
+        "audio_url": "audio/ghepvan_audio/86.m4a"
+    },
+    {
+        "id": "6bea25fc-c188-4f90-8dd9-14da3399d989",
+        "question_syllable": "ăm",
+        "correct_answer": "ăm",
+        "option1": "ăm",
+        "option2": "am",
+        "option3": "âm",
+        "option4": "ăn",
+        "audio_url": "audio/ghepvan_audio/8.m4a"
+    },
+    {
+        "id": "6bf65f59-71c4-4daa-8596-28dfd020c0ba",
+        "question_syllable": "ăn",
+        "correct_answer": "ăn",
+        "option1": "ăn",
+        "option2": "an",
+        "option3": "ăng",
+        "option4": "ân",
+        "audio_url": "audio/ghepvan_audio/9.m4a"
+    },
+    {
+        "id": "71019d0c-67c6-4966-ab99-d9cd326ee229",
+        "question_syllable": "ức",
+        "correct_answer": "ức",
+        "option1": "ộc",
+        "option2": "ức",
+        "option3": "ọc",
+        "option4": "ớc",
+        "audio_url": "audio/ghepvan_audio/113.m4a"
+    },
+    {
+        "id": "71b1a555-d2c2-496b-96fd-10ff0b992c57",
+        "question_syllable": "ênh",
+        "correct_answer": "ênh",
+        "option1": "ênh",
+        "option2": "inh",
+        "option3": "anh",
+        "option4": "en",
+        "audio_url": "audio/ghepvan_audio/29.m4a"
+    },
+    {
+        "id": "73b9163d-f8ff-43ed-b698-04d52f4f13b0",
+        "question_syllable": "ay",
+        "correct_answer": "ay",
+        "option1": "ay",
+        "option2": "ây",
+        "option3": "ai",
+        "option4": "a",
+        "audio_url": "audio/ghepvan_audio/91.m4a"
+    },
+    {
+        "id": "75f79142-2045-4b5b-932f-901fd8a79361",
+        "question_syllable": "uyên",
+        "correct_answer": "uyên",
+        "option1": "uyên",
+        "option2": "iên",
+        "option3": "yên",
+        "option4": "uôn",
+        "audio_url": "audio/ghepvan_audio/94.m4a"
+    },
+    {
+        "id": "783954ce-746b-49e0-882a-07eb718d967f",
+        "question_syllable": "uôn",
+        "correct_answer": "uôn",
+        "option1": "uôn",
+        "option2": "un",
+        "option3": "ôn",
+        "option4": "uan",
+        "audio_url": "audio/ghepvan_audio/77.m4a"
+    },
+    {
+        "id": "7958541e-7d1b-40cb-8bc2-e260fe58fad6",
+        "question_syllable": "ươi",
+        "correct_answer": "ươi",
+        "option1": "ươi",
+        "option2": "iêu",
+        "option3": "uôi",
+        "option4": "ưi",
+        "audio_url": "audio/ghepvan_audio/89.m4a"
+    },
+    {
+        "id": "7a36958a-8527-438e-bf66-beeda023f068",
+        "question_syllable": "ôp",
+        "correct_answer": "ôp",
+        "option1": "ôp",
+        "option2": "op",
+        "option3": "âp",
+        "option4": "ơp",
+        "audio_url": "audio/ghepvan_audio/59.m4a"
+    },
+    {
+        "id": "7ae5bf78-95e1-4bdd-8b47-351f13bbeb51",
+        "question_syllable": "ap",
+        "correct_answer": "ap",
+        "option1": "ăt",
+        "option2": "ap",
+        "option3": "ập",
+        "option4": "ăt",
+        "audio_url": "audio/ghepvan_audio/107.m4a"
+    },
+    {
+        "id": "7b258dd9-1345-4bd5-b5fe-cf8cb6e10cfa",
+        "question_syllable": "ế",
+        "correct_answer": "ế",
+        "option1": "ề",
+        "option2": "ế",
+        "option3": "ể",
+        "option4": "ệ",
+        "audio_url": "audio/ghepvan_audio/122.m4a"
+    },
+    {
+        "id": "810ecbe7-7a8c-4a31-806c-2dc7bd78f2c7",
+        "question_syllable": "in",
+        "correct_answer": "in",
+        "option1": "in",
+        "option2": "in",
+        "option3": "in",
+        "option4": "in",
+        "audio_url": "audio/ghepvan_audio/31.m4a"
+    },
+    {
+        "id": "8481abe1-1e2d-4f36-bc8a-7a4b7b38806a",
+        "question_syllable": "oam",
+        "correct_answer": "oam",
+        "option1": "oam",
+        "option2": "om",
+        "option3": "am",
+        "option4": "uam",
+        "audio_url": "audio/ghepvan_audio/48.m4a"
+    },
+    {
+        "id": "859cc814-092b-49a1-a3bc-163146427e29",
+        "question_syllable": "ệ",
+        "correct_answer": "ệ",
+        "option1": "ễ",
+        "option2": "ể",
+        "option3": "ệ",
+        "option4": "ế",
+        "audio_url": "audio/ghepvan_audio/125.m4a"
+    },
+    {
+        "id": "871f1cf1-949e-48e5-807e-276721790db8",
+        "question_syllable": "ươm",
+        "correct_answer": "ươm",
+        "option1": "ươm",
+        "option2": "uôm",
+        "option3": "ưm",
+        "option4": "ơm",
+        "audio_url": "audio/ghepvan_audio/85.m4a"
+    },
+    {
+        "id": "87900f1c-f28b-42fc-a74e-dfa743f9eeaf",
+        "question_syllable": "im",
+        "correct_answer": "im",
+        "option1": "im",
+        "option2": "âm",
+        "option3": "em",
+        "option4": "êm",
+        "audio_url": "audio/ghepvan_audio/30.m4a"
+    },
+    {
+        "id": "88beb1ec-0665-470c-8e7d-0690f292a6f2",
+        "question_syllable": "om",
+        "correct_answer": "om",
+        "option1": "om",
+        "option2": "âm",
+        "option3": "ơm",
+        "option4": "um",
+        "audio_url": "audio/ghepvan_audio/41.m4a"
+    },
+    {
+        "id": "89aaf62d-8eec-4a09-85e3-8041c3775b88",
+        "question_syllable": "ăng",
+        "correct_answer": "ăng",
+        "option1": "ăng",
+        "option2": "ang",
+        "option3": "ăn",
+        "option4": "âng",
+        "audio_url": "audio/ghepvan_audio/10.m4a"
+    },
+    {
+        "id": "8c77ea25-c779-46d6-a19b-c37acb27a236",
+        "question_syllable": "ạp",
+        "correct_answer": "ạp",
+        "option1": "ập",
+        "option2": "áp",
+        "option3": "ạp",
+        "option4": "ăt",
+        "audio_url": "audio/ghepvan_audio/108.m4a"
+    },
+    {
+        "id": "8f320f06-dd3e-443c-8bc5-1d1d48c3e8ad",
+        "question_syllable": "ưm",
+        "correct_answer": "ưm",
+        "option1": "ưm",
+        "option2": "um",
+        "option3": "ôm",
+        "option4": "ơm",
+        "audio_url": "audio/ghepvan_audio/80.m4a"
+    },
+    {
+        "id": "8f68d9af-ea7d-40b7-85d9-f48627d9fe58",
+        "question_syllable": "oanh",
+        "correct_answer": "oanh",
+        "option1": "oanh",
+        "option2": "oang",
+        "option3": "anh",
+        "option4": "oan",
+        "audio_url": "audio/ghepvan_audio/51.m4a"
+    },
+    {
+        "id": "91191b29-80f2-4f4b-bd22-d649d7f16a42",
+        "question_syllable": "un",
+        "correct_answer": "un",
+        "option1": "un",
+        "option2": "ôn",
+        "option3": "on",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/67.m4a"
+    },
+    {
+        "id": "91d75ca5-8ff2-4a59-905c-76e9e5f4da5d",
+        "question_syllable": "ăp",
+        "correct_answer": "ăp",
+        "option1": "ơp",
+        "option2": "ap",
+        "option3": "âp",
+        "option4": "ăp",
+        "audio_url": "audio/ghepvan_audio/11.m4a"
+    },
+    {
+        "id": "9235e855-1942-4ce0-a027-505f907a7c22",
+        "question_syllable": "ăc",
+        "correct_answer": "ăc",
+        "option1": "ăc",
+        "option2": "ac",
+        "option3": "ec",
+        "option4": "âc",
+        "audio_url": "audio/ghepvan_audio/12.m4a"
+    },
+    {
+        "id": "92c973d4-3277-458f-b967-efb100856fb4",
+        "question_syllable": "ây",
+        "correct_answer": "ây",
+        "option1": "ây",
+        "option2": "ay",
+        "option3": "uây",
+        "option4": "âi",
+        "audio_url": "audio/ghepvan_audio/92.m4a"
+    },
+    {
+        "id": "93a8fb1b-29a9-42c4-b753-9abbd740aae0",
+        "question_syllable": "anh",
+        "correct_answer": "anh",
+        "option1": "anh",
+        "option2": "ênh",
+        "option3": "inh",
+        "option4": "ên",
+        "audio_url": "audio/ghepvan_audio/5.m4a"
+    },
+    {
+        "id": "945fd2af-292a-4048-932a-94c1cb137a80",
+        "question_syllable": "ung",
+        "correct_answer": "ung",
+        "option1": "ung",
+        "option2": "ông",
+        "option3": "ong",
+        "option4": "ưng",
+        "audio_url": "audio/ghepvan_audio/68.m4a"
+    },
+    {
+        "id": "951dd798-0297-4d3e-99de-1b1d4aa82934",
+        "question_syllable": "em",
+        "correct_answer": "em",
+        "option1": "em",
+        "option2": "êm",
+        "option3": "ơm",
+        "option4": "am",
+        "audio_url": "audio/ghepvan_audio/19.m4a"
+    },
+    {
+        "id": "9919100e-9cbb-4004-b55d-4ddff6e2e430",
+        "question_syllable": "ang",
+        "correct_answer": "ang",
+        "option1": "ang",
+        "option2": "ăng",
+        "option3": "ong",
+        "option4": "âng",
+        "audio_url": "audio/ghepvan_audio/4.m4a"
+    },
+    {
+        "id": "9bc88ec2-6ded-4ec2-b044-1ab24c68e464",
+        "question_syllable": "op",
+        "correct_answer": "op",
+        "option1": "op",
+        "option2": "ôp",
+        "option3": "ăp",
+        "option4": "âp",
+        "audio_url": "audio/ghepvan_audio/44.m4a"
+    },
+    {
+        "id": "a10b14ff-bfde-4172-8591-ba74e24bf480",
+        "question_syllable": "oang",
+        "correct_answer": "oang",
+        "option1": "oang",
+        "option2": "ang",
+        "option3": "ăng",
+        "option4": "oanh",
+        "audio_url": "audio/ghepvan_audio/50.m4a"
+    },
+    {
+        "id": "a1a240e8-35fe-47d3-bfab-a7599dc172eb",
+        "question_syllable": "ưp",
+        "correct_answer": "ưp",
+        "option1": "ưp",
+        "option2": "up",
+        "option3": "ôp",
+        "option4": "êp",
+        "audio_url": "audio/ghepvan_audio/83.m4a"
+    },
+    {
+        "id": "a4b53e92-0dec-47b6-a7d8-bd367ef960c5",
+        "question_syllable": "ươt",
+        "correct_answer": "ươt",
+        "option1": "ươt",
+        "option2": "uôt",
+        "option3": "ưt",
+        "option4": "ơt",
+        "audio_url": "audio/ghepvan_audio/88.m4a"
+    },
+    {
+        "id": "a607a9c1-2f0b-407e-9b6f-0877d44ee391",
+        "question_syllable": "inh",
+        "correct_answer": "inh",
+        "option1": "inh",
+        "option2": "anh",
+        "option3": "ênh",
+        "option4": "en",
+        "audio_url": "audio/ghepvan_audio/32.m4a"
+    },
+    {
+        "id": "a899b4fe-20ad-4956-8b06-cb2737aa33e1",
+        "question_syllable": "eo",
+        "correct_answer": "eo",
+        "option1": "em",
+        "option2": "ẹo",
+        "option3": "êo",
+        "option4": "eo",
+        "audio_url": "audio/ghepvan_audio/118.m4a"
+    },
+    {
+        "id": "ab7caef2-bc1a-405d-9a24-56868dae734d",
+        "question_syllable": "âng",
+        "correct_answer": "âng",
+        "option1": "âng",
+        "option2": "ang",
+        "option3": "ăng",
+        "option4": "ông",
+        "audio_url": "audio/ghepvan_audio/16.m4a"
+    },
+    {
+        "id": "b7e46a1b-d3c0-478d-a933-1d31c0f09cd8",
+        "question_syllable": "êt",
+        "correct_answer": "êt",
+        "option1": "êt",
+        "option2": "et",
+        "option3": "ăt",
+        "option4": "it",
+        "audio_url": "audio/ghepvan_audio/28.m4a"
+    },
+    {
+        "id": "ba22a2b0-6e83-4620-88bd-8f22cf5c0bfc",
+        "question_syllable": "oét",
+        "correct_answer": "oét",
+        "option1": "oét",
+        "option2": "êt",
+        "option3": "ét",
+        "option4": "ot",
+        "audio_url": "audio/ghepvan_audio/53.m4a"
+    },
+    {
+        "id": "c0062756-5eda-445e-955c-1a09787f762c",
+        "question_syllable": "am",
+        "correct_answer": "am",
+        "option1": "am",
+        "option2": "âm",
+        "option3": "ơm",
+        "option4": "ăm",
+        "audio_url": "audio/ghepvan_audio/2.m4a"
+    },
+    {
+        "id": "c145c0d6-0871-49d7-9d69-7137058c4ac7",
+        "question_syllable": "uân",
+        "correct_answer": "uân",
+        "option1": "uân",
+        "option2": "ân",
+        "option3": "uan",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/72.m4a"
+    },
+    {
+        "id": "c51beea1-cdc0-49ee-84cd-447297c8b7d0",
+        "question_syllable": "ưn",
+        "correct_answer": "ưn",
+        "option1": "ưn",
+        "option2": "un",
+        "option3": "ôn",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/81.m4a"
+    },
+    {
+        "id": "c523e8f3-a58f-4ebc-9b79-274ddcebd2a2",
+        "question_syllable": "êp",
+        "correct_answer": "êp",
+        "option1": "êp",
+        "option2": "ép",
+        "option3": "ơp",
+        "option4": "ap",
+        "audio_url": "audio/ghepvan_audio/27.m4a"
+    },
+    {
+        "id": "c8e93a55-bc67-417e-af2d-9eae4feb518d",
+        "question_syllable": "uây",
+        "correct_answer": "uây",
+        "option1": "uây",
+        "option2": "ây",
+        "option3": "ay",
+        "option4": "uy",
+        "audio_url": "audio/ghepvan_audio/75.m4a"
+    },
+    {
+        "id": "cb6fed4f-a5c3-4a29-9c9e-364f561d4536",
+        "question_syllable": "ôm",
+        "correct_answer": "ôm",
+        "option1": "ôm",
+        "option2": "om",
+        "option3": "âm",
+        "option4": "ơm",
+        "audio_url": "audio/ghepvan_audio/56.m4a"
+    },
+    {
+        "id": "cbcd1ad4-265f-4d2c-b32c-24fa76cfee29",
+        "question_syllable": "ộc",
+        "correct_answer": "ộc",
+        "option1": "ức",
+        "option2": "ốc",
+        "option3": "ộc",
+        "option4": "ọc",
+        "audio_url": "audio/ghepvan_audio/112.m4a"
+    },
+    {
+        "id": "cf46fb28-5e56-4a63-9f6a-cf47fddaae88",
+        "question_syllable": "ut",
+        "correct_answer": "ut",
+        "option1": "ut",
+        "option2": "ôt",
+        "option3": "ăt",
+        "option4": "it",
+        "audio_url": "audio/ghepvan_audio/70.m4a"
+    },
+    {
+        "id": "cf671aac-2c68-4d1a-b4b1-d8ba98f406f1",
+        "question_syllable": "um",
+        "correct_answer": "um",
+        "option1": "um",
+        "option2": "ôm",
+        "option3": "âm",
+        "option4": "om",
+        "audio_url": "audio/ghepvan_audio/66.m4a"
+    },
+    {
+        "id": "d2b613e1-0eac-4521-9de9-f9d4304458b0",
+        "question_syllable": "ắc",
+        "correct_answer": "ắc",
+        "option1": "ặc",
+        "option2": "ắc",
+        "option3": "át",
+        "option4": "ăt",
+        "audio_url": "audio/ghepvan_audio/102.m4a"
+    },
+    {
+        "id": "d5fafe7f-dbf8-4f1c-995c-cd5b52c8c68b",
+        "question_syllable": "uy",
+        "correct_answer": "uy",
+        "option1": "uy",
+        "option2": "uyn",
+        "option3": "uyt",
+        "option4": "uay",
+        "audio_url": "audio/ghepvan_audio/93.m4a"
+    },
+    {
+        "id": "d78e6419-ff51-4383-9665-e1f282d9620f",
+        "question_syllable": "âp",
+        "correct_answer": "âp",
+        "option1": "âp",
+        "option2": "ap",
+        "option3": "ăp",
+        "option4": "ôp",
+        "audio_url": "audio/ghepvan_audio/17.m4a"
+    },
+    {
+        "id": "d824f153-9e66-4bfd-a16e-0e23f4953fd4",
+        "question_syllable": "it",
+        "correct_answer": "it",
+        "option1": "it",
+        "option2": "ít",
+        "option3": "êt",
+        "option4": "ịt",
+        "audio_url": "audio/ghepvan_audio/34.m4a"
+    },
+    {
+        "id": "d9757916-9a15-4ccc-837e-ec03e311ff34",
+        "question_syllable": "oc",
+        "correct_answer": "oc",
+        "option1": "ốc",
+        "option2": "ọc",
+        "option3": "oc",
+        "option4": "ợc",
+        "audio_url": "audio/ghepvan_audio/110.m4a"
+    },
+    {
+        "id": "e120e213-a2e4-4f14-b256-4f02cd5e89fb",
+        "question_syllable": "uông",
+        "correct_answer": "uông",
+        "option1": "uông",
+        "option2": "ung",
+        "option3": "ông",
+        "option4": "ương",
+        "audio_url": "audio/ghepvan_audio/78.m4a"
+    },
+    {
+        "id": "e4d09a87-a030-4554-8ad5-a0fb56608498",
+        "question_syllable": "ac",
+        "correct_answer": "ac",
+        "option1": "ắc",
+        "option2": "ap",
+        "option3": "ac",
+        "option4": "ăt",
+        "audio_url": "audio/ghepvan_audio/101.m4a"
+    },
+    {
+        "id": "e57f5ed3-4cbd-451b-888d-0fe060588ddc",
+        "question_syllable": "ơm",
+        "correct_answer": "ơm",
+        "option1": "ơm",
+        "option2": "om",
+        "option3": "âm",
+        "option4": "êm",
+        "audio_url": "audio/ghepvan_audio/61.m4a"
+    },
+    {
+        "id": "e6eaae99-9a87-49e3-bc79-b1b78ccb292d",
+        "question_syllable": "oan",
+        "correct_answer": "oan",
+        "option1": "oan",
+        "option2": "on",
+        "option3": "an",
+        "option4": "uan",
+        "audio_url": "audio/ghepvan_audio/49.m4a"
+    },
+    {
+        "id": "ec0e0944-d96c-40bb-b1b0-c0f2b225377f",
+        "question_syllable": "ân",
+        "correct_answer": "ân",
+        "option1": "ân",
+        "option2": "ăn",
+        "option3": "an",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/15.m4a"
+    },
+    {
+        "id": "ee58dbfb-c156-48c6-bdd0-6f6a74713e92",
+        "question_syllable": "ông",
+        "correct_answer": "ông",
+        "option1": "ông",
+        "option2": "ong",
+        "option3": "âng",
+        "option4": "ung",
+        "audio_url": "audio/ghepvan_audio/58.m4a"
+    },
+    {
+        "id": "f9e52fe4-cfc9-428a-9464-7bb3cb378608",
+        "question_syllable": "ôn",
+        "correct_answer": "ôn",
+        "option1": "ôn",
+        "option2": "on",
+        "option3": "un",
+        "option4": "ơn",
+        "audio_url": "audio/ghepvan_audio/57.m4a"
+    },
+    {
+        "id": "fb4d5b9d-7deb-4fe0-86df-9c283aa7ea7f",
+        "question_syllable": "oeo",
+        "correct_answer": "oeo",
+        "option1": "oeo",
+        "option2": "eo",
+        "option3": "oe",
+        "option4": "o",
+        "audio_url": "audio/ghepvan_audio/55.m4a"
+    },
+    {
+        "id": "fb6ff941-0640-4bf8-857d-a447ab628441",
+        "question_syllable": "ơn",
+        "correct_answer": "ơn",
+        "option1": "ơn",
+        "option2": "ôn",
+        "option3": "en",
+        "option4": "ân",
+        "audio_url": "audio/ghepvan_audio/62.m4a"
+    },
+    {
+        "id": "fc3ea7a2-47f5-46d7-a006-1d7972da6bc5",
+        "question_syllable": "yêu",
+        "correct_answer": "yêu",
+        "option1": "yêu",
+        "option2": "êu",
+        "option3": "êu",
+        "option4": "yều",
+        "audio_url": "audio/ghepvan_audio/95.m4a"
+    },
+    {
+        "id": "fd3f8626-1e3c-45bb-ac5e-974d8759a96b",
+        "question_syllable": "ât",
+        "correct_answer": "ât",
+        "option1": "ât",
+        "option2": "at",
+        "option3": "ăt",
+        "option4": "ôt",
+        "audio_url": "audio/ghepvan_audio/18.m4a"
+    }
+]

@@ -1,0 +1,2567 @@
+[
+    {
+        "id": "0047e60d-eed0-47af-b849-3abf299c9572",
+        "audio_url": "audio/word_audio/453.m4a",
+        "correct_answer": "Ánh trăng",
+        "option1": "Ánh nắng",
+        "option2": "Ánh đèn",
+        "option3": "Ánh trăng",
+        "option4": "Ánh sáng"
+    },
+    {
+        "id": "00d14035-3c80-4490-aaba-7136c385f932",
+        "audio_url": "audio/word_audio/621.m4a",
+        "correct_answer": "Cá trê",
+        "option1": "Cá quả",
+        "option2": "Cá chuối",
+        "option3": "Cá trê",
+        "option4": "Cá rô"
+    },
+    {
+        "id": "01c23b6d-1c51-4c10-8b35-a5c2e4097f70",
+        "audio_url": "audio/word_audio/235.m4a",
+        "correct_answer": "Đi chợ",
+        "option1": "Đi chợ",
+        "option2": "Đi chơi",
+        "option3": "Đi học",
+        "option4": "đi bơi"
+    },
+    {
+        "id": "01ee8a9b-a49d-4055-91bf-c4cacd6defe2",
+        "audio_url": "audio/word_audio/620.m4a",
+        "correct_answer": "Sáng",
+        "option1": "Tối",
+        "option2": "Sáng",
+        "option3": "Chiều",
+        "option4": "Trưa"
+    },
+    {
+        "id": "03b7c7c3-77ee-480e-9183-2d85704a15cb",
+        "audio_url": "audio/word_audio/265.m4a",
+        "correct_answer": "Con nít",
+        "option1": "Con nít",
+        "option2": "Trẻ con",
+        "option3": "Con nhỏ",
+        "option4": "Thiếu nhi"
+    },
+    {
+        "id": "04e5cfe6-e560-47c2-9a81-83dea8f4a60c",
+        "audio_url": "audio/word_audio/616.m4a",
+        "correct_answer": "Ngôi làng",
+        "option1": "Ngôi nhà",
+        "option2": "Ngòi chùa",
+        "option3": "Ngôi làng",
+        "option4": "Ngôi sao"
+    },
+    {
+        "id": "06483e0e-06d3-49e6-ac60-b6c3485d3737",
+        "audio_url": "audio/word_audio/14.m4a",
+        "correct_answer": "Cây hoa hồng",
+        "option1": "Cây hoa hồng",
+        "option2": "Cây hoa lan",
+        "option3": "Bông hoa hồng",
+        "option4": "Cây hoa đào"
+    },
+    {
+        "id": "07837fc4-43f9-4e9a-9d79-910a583751b3",
+        "audio_url": "audio/word_audio/226.m4a",
+        "correct_answer": "Con mèo",
+        "option1": "Con mèo",
+        "option2": "Con cún",
+        "option3": "Chó mèo",
+        "option4": "Mặt mèo"
+    },
+    {
+        "id": "0877e853-85d0-47cd-ae20-0c3c69b17883",
+        "audio_url": "audio/word_audio/113.m4a",
+        "correct_answer": "rau cải",
+        "option1": "rau cải",
+        "option2": "Rau cần",
+        "option3": "cải ngọt",
+        "option4": "Câu cá"
+    },
+    {
+        "id": "0b776054-39df-4f87-88a4-81b2f42670a1",
+        "audio_url": "audio/word_audio/4.m4a",
+        "correct_answer": "Trưa",
+        "option1": "Trưa",
+        "option2": "Sáng",
+        "option3": "Tối",
+        "option4": "Chiều"
+    },
+    {
+        "id": "0b7dee56-79b5-4c41-94fa-d11c7e02dea9",
+        "audio_url": "audio/word_audio/23.m4a",
+        "correct_answer": "Sáng mai!",
+        "option1": "Sáng mai!",
+        "option2": "Ngày mai!",
+        "option3": "Sáng Nay!",
+        "option4": "Tối mai!"
+    },
+    {
+        "id": "0c156bc2-55c6-49ab-b880-ff11a644038a",
+        "audio_url": "audio/word_audio/170.m4a",
+        "correct_answer": "Bóng điện",
+        "option1": "Bóng điện",
+        "option2": "Bóng đèn",
+        "option3": "Bóng Hồng",
+        "option4": "Bông nước"
+    },
+    {
+        "id": "0ccbf570-45e3-4858-9037-1b8c36cbc580",
+        "audio_url": "audio/word_audio/460.m4a",
+        "correct_answer": "Máy tính",
+        "option1": "Máy in",
+        "option2": "Máy bay",
+        "option3": "Máy tính",
+        "option4": "Máy lạnh"
+    },
+    {
+        "id": "0e79c802-eaab-4f51-9d1f-0e97b5533f1e",
+        "audio_url": "audio/word_audio/174.m4a",
+        "correct_answer": "Đá bóng",
+        "option1": "Đá bóng",
+        "option2": "Đá bông",
+        "option3": "Đá bòng",
+        "option4": "Đá bổng"
+    },
+    {
+        "id": "0f177460-c4d6-4bcd-8055-c130ebf2c15c",
+        "audio_url": "audio/word_audio/227.m4a",
+        "correct_answer": "Con dê",
+        "option1": "Con dê",
+        "option2": "Con bò",
+        "option3": "Con cừu",
+        "option4": "Con nghé"
+    },
+    {
+        "id": "0f7201da-6724-43fd-9b0e-1e3fe1837cd8",
+        "audio_url": "audio/word_audio/64.m4a",
+        "correct_answer": "Con lợn rừng",
+        "option1": "Con lợn nhà",
+        "option2": "Con lợn rừng non",
+        "option3": "Con heo rừng",
+        "option4": "Con lợn rừng"
+    },
+    {
+        "id": "0fedac2c-6b30-499d-b000-ac218b56d26f",
+        "audio_url": "audio/word_audio/229.m4a",
+        "correct_answer": "Đôi dép",
+        "option1": "Đôi dép",
+        "option2": "Đôi giày",
+        "option3": "Chiếc dép",
+        "option4": "Đi dép"
+    },
+    {
+        "id": "1045d0d9-bf27-43dc-9a0e-ff04f39cf742",
+        "audio_url": "audio/word_audio/52.m4a",
+        "correct_answer": "Cái áo",
+        "option1": "Cái khăn",
+        "option2": "Cái quần",
+        "option3": "Cái áo",
+        "option4": "Cái mũ"
+    },
+    {
+        "id": "10910fe2-634b-4e03-9615-4528dd5afa70",
+        "audio_url": "audio/word_audio/290.m4a",
+        "correct_answer": "Móc áo",
+        "option1": "Móc áo",
+        "option2": "Mắc áo",
+        "option3": "Móc khóa",
+        "option4": "Móc treo"
+    },
+    {
+        "id": "117b25ae-aeba-45ab-a56a-3a5a76cff200",
+        "audio_url": "audio/word_audio/187.m4a",
+        "correct_answer": "Ngôi nhà",
+        "option1": "Ngôi nhà",
+        "option2": "Ngòi chùa",
+        "option3": "Ngôi làng",
+        "option4": "Ngôi sao"
+    },
+    {
+        "id": "1192308a-7b2a-490b-bfaa-d2efe4aeb83c",
+        "audio_url": "audio/word_audio/68.m4a",
+        "correct_answer": "Thời tiết",
+        "option1": "Thời thế",
+        "option2": "Thời tết",
+        "option3": "Thời thiết",
+        "option4": "Thời tiết"
+    },
+    {
+        "id": "122f1695-d0cc-4a95-9558-a608860b63e0",
+        "audio_url": "audio/word_audio/48.m4a",
+        "correct_answer": "Cánh cửa",
+        "option1": "Cánh cửa",
+        "option2": "Cửa sổ",
+        "option3": "Bức tường",
+        "option4": "Khung cửa"
+    },
+    {
+        "id": "128e0f75-092b-486f-a432-841f07c8dfbf",
+        "audio_url": "audio/word_audio/25.m4a",
+        "correct_answer": "Trời rất đẹp",
+        "option1": "Trời rất đẹp",
+        "option2": "Trời rất xấu",
+        "option3": "Trời rất nóng",
+        "option4": "Trời rất lạnh"
+    },
+    {
+        "id": "12c29b72-3bb5-42eb-87fc-b01cb6524646",
+        "audio_url": "audio/word_audio/83.m4a",
+        "correct_answer": "Vòi nước",
+        "option1": "Vòi hoa sen",
+        "option2": "Vòi xịt",
+        "option3": "Vòi tưới",
+        "option4": "Vòi nước"
+    },
+    {
+        "id": "13931b48-02ae-4b2c-9520-2a63abcaeeb1",
+        "audio_url": "audio/word_audio/35.m4a",
+        "correct_answer": "Tối",
+        "option1": "Tối",
+        "option2": "Sáng",
+        "option3": "Chiều",
+        "option4": "Trưa"
+    },
+    {
+        "id": "13ba74da-4582-432b-a0c1-6121efe4268b",
+        "audio_url": "audio/word_audio/273.m4a",
+        "correct_answer": "Cá quả",
+        "option1": "Cá quả",
+        "option2": "Cá chuối",
+        "option3": "Cá trê",
+        "option4": "Cá rô"
+    },
+    {
+        "id": "13deb4ca-e15c-44ce-bcfc-af767b06050c",
+        "audio_url": "audio/word_audio/176.m4a",
+        "correct_answer": "Cái Bơm",
+        "option1": "Cái Bơm",
+        "option2": "Cái Bờm",
+        "option3": "Cây bông",
+        "option4": "Cái Nơm"
+    },
+    {
+        "id": "1411ec11-35af-47b6-b1c3-49221662d3db",
+        "audio_url": "audio/word_audio/222.m4a",
+        "correct_answer": "Mũ bảo hiểm",
+        "option1": "Mũ bảo hiểm",
+        "option2": "Nón bảo hộ",
+        "option3": "Mũ an toàn",
+        "option4": "Nón bảo hiểm"
+    },
+    {
+        "id": "15d400bf-7278-42b8-92d1-0d35eef7b1f7",
+        "audio_url": "audio/word_audio/150.m4a",
+        "correct_answer": "Cái giường",
+        "option1": "Cái giường",
+        "option2": "Cái gương",
+        "option3": "Cái lược",
+        "option4": "Cái võng"
+    },
+    {
+        "id": "163e6012-87b7-4ffa-aaf5-8803aa8478c5",
+        "audio_url": "audio/word_audio/98.m4a",
+        "correct_answer": "Áo ba lỗ",
+        "option1": "Áo ba tầng",
+        "option2": "Áo ba ngăn",
+        "option3": "Áo ba sọc",
+        "option4": "Áo ba lỗ"
+    },
+    {
+        "id": "16b1e25c-1ab2-4845-a771-77b70f635869",
+        "audio_url": "audio/word_audio/629.m4a",
+        "correct_answer": "Trời mưa",
+        "option1": "Trời tối",
+        "option2": "Trời đêm",
+        "option3": "Trời mưa",
+        "option4": "Trời sáng"
+    },
+    {
+        "id": "17f78491-3c91-4684-bcf5-27cd4c109d73",
+        "audio_url": "audio/word_audio/613.m4a",
+        "correct_answer": "Chiếc dép",
+        "option1": "Đôi dép",
+        "option2": "Đôi giày",
+        "option3": "Chiếc dép",
+        "option4": "Đi dép"
+    },
+    {
+        "id": "1869353b-23e7-45ba-a44d-41e277e0fd73",
+        "audio_url": "audio/word_audio/61.m4a",
+        "correct_answer": "Cánh rừng",
+        "option1": "Cánh đồng",
+        "option2": "Cánh rừng",
+        "option3": "Rừng cây",
+        "option4": "Cảnh đồng"
+    },
+    {
+        "id": "1871a7d0-d87f-4efd-a4c9-3385ca27bb9c",
+        "audio_url": "audio/word_audio/243.m4a",
+        "correct_answer": "Đôi giày",
+        "option1": "cái giày",
+        "option2": "Đôi dép",
+        "option3": "Đôi giày",
+        "option4": "Giày da"
+    },
+    {
+        "id": "19126cdc-afaf-4363-92e3-30623acb2a55",
+        "audio_url": "audio/word_audio/155.m4a",
+        "correct_answer": "Nước chè",
+        "option1": "Nước chè",
+        "option2": "Nước lọc",
+        "option3": "Trà xanh",
+        "option4": "Nước trà"
+    },
+    {
+        "id": "19b4169d-6da6-45fb-a226-952a16c6d428",
+        "audio_url": "audio/word_audio/156.m4a",
+        "correct_answer": "Trời tối",
+        "option1": "Trời tối",
+        "option2": "Trời đêm",
+        "option3": "Trời mưa",
+        "option4": "Trời sáng"
+    },
+    {
+        "id": "1ac484ee-2de3-48b4-9645-70e7c47ea589",
+        "audio_url": "audio/word_audio/219.m4a",
+        "correct_answer": "Mặt trăng",
+        "option1": "Mặt trăng",
+        "option2": "Mặt trời",
+        "option3": "Ánh trăng",
+        "option4": "Đêm trăng"
+    },
+    {
+        "id": "1b1b547e-e683-4c90-9bf9-437399444a70",
+        "audio_url": "audio/word_audio/212.m4a",
+        "correct_answer": "Con lợn",
+        "option1": "Con lợn",
+        "option2": "Con heo",
+        "option3": "Con bò",
+        "option4": "Con dê"
+    },
+    {
+        "id": "1b3a1b62-64a6-4194-a00e-7a1c39c5d671",
+        "audio_url": "audio/word_audio/482.m4a",
+        "correct_answer": "Con cua",
+        "option1": "Con cá",
+        "option2": "Con sứa",
+        "option3": "Con cua",
+        "option4": "Con trai"
+    },
+    {
+        "id": "1c3ea571-4a96-45e9-ae3c-e009af8052b6",
+        "audio_url": "audio/word_audio/196.m4a",
+        "correct_answer": "Chống gậy",
+        "option1": "Chống gậy",
+        "option2": "Chống lưng",
+        "option3": "Chống đẩy",
+        "option4": "Chống nắng"
+    },
+    {
+        "id": "1c474edd-673d-406a-9e2a-d7c6011778e7",
+        "audio_url": "audio/word_audio/154.m4a",
+        "correct_answer": "Rau đay",
+        "option1": "Rau đay",
+        "option2": "Rau má",
+        "option3": "Rau cải",
+        "option4": "Rau muống"
+    },
+    {
+        "id": "1c8358ba-5a00-4fa8-9d96-11a00a615796",
+        "audio_url": "audio/word_audio/71.m4a",
+        "correct_answer": "Bóng điện",
+        "option1": "Bóng đèn",
+        "option2": "Đèn điện",
+        "option3": "Đèn bàn",
+        "option4": "Bóng điện"
+    },
+    {
+        "id": "1d5c9a88-a865-410b-aafc-c7508652742a",
+        "audio_url": "audio/word_audio/50.m4a",
+        "correct_answer": "Ngôi Nhà",
+        "option1": "Căn hộ",
+        "option2": "Ngôi Nhà",
+        "option3": "Căn phòng",
+        "option4": "Tòa nhà"
+    },
+    {
+        "id": "1daf13aa-8c9a-44a6-85f3-962ed318cf5d",
+        "audio_url": "audio/word_audio/166.m4a",
+        "correct_answer": "Con Trâu",
+        "option1": "Con Trâu",
+        "option2": "Con nghé",
+        "option3": "Con Bò",
+        "option4": "Con Trai"
+    },
+    {
+        "id": "1df3ddd2-42d0-4954-89f2-41390e5970d8",
+        "audio_url": "audio/word_audio/415.m4a",
+        "correct_answer": "Quả ổi",
+        "option1": "Cái chổi",
+        "option2": "Củ tỏi",
+        "option3": "Quả ổi",
+        "option4": "Quả cam"
+    },
+    {
+        "id": "1e87e4c7-3efd-45f8-b860-5f4294f3f0c8",
+        "audio_url": "audio/word_audio/619.m4a",
+        "correct_answer": "Vòi tưới",
+        "option1": "Vòi hoa sen",
+        "option2": "Vòi xịt",
+        "option3": "Vòi tưới",
+        "option4": "Vòi nước"
+    },
+    {
+        "id": "1f86df49-681e-48e9-bf72-d1ee6bfa9aa1",
+        "audio_url": "audio/word_audio/151.m4a",
+        "correct_answer": "Con cáo",
+        "option1": "Con cáo",
+        "option2": "Con chồn",
+        "option3": "Con sói",
+        "option4": "Con gà"
+    },
+    {
+        "id": "22319960-0208-4e53-9162-448191570881",
+        "audio_url": "audio/word_audio/256.m4a",
+        "correct_answer": "Cánh cửa",
+        "option1": "Cánh diều",
+        "option2": "Cửa sổ",
+        "option3": "Cánh cửa",
+        "option4": "Khung cửa"
+    },
+    {
+        "id": "2588dea2-3dac-4036-96a2-15d1825e286e",
+        "audio_url": "audio/word_audio/122.m4a",
+        "correct_answer": "Cái thìa",
+        "option1": "Cái thìa",
+        "option2": "Cái dĩa",
+        "option3": "Cái muỗng",
+        "option4": "Cái chén"
+    },
+    {
+        "id": "26b8579f-7652-46c1-a0bb-53c9853e43ba",
+        "audio_url": "audio/word_audio/267.m4a",
+        "correct_answer": "Học tiếng anh",
+        "option1": "Học tiếng anh",
+        "option2": "Học tiếng việt",
+        "option3": "Nói tiếng việt",
+        "option4": "Nghe tiếng Anh"
+    },
+    {
+        "id": "2728374c-6c7a-4357-a746-cf81d658c445",
+        "audio_url": "audio/word_audio/474.m4a",
+        "correct_answer": "Mùa xuân",
+        "option1": "Mùa đông",
+        "option2": "Mùa thu",
+        "option3": "Mùa xuân",
+        "option4": "Mùa hè"
+    },
+    {
+        "id": "27f4622d-e709-4b13-bde7-c424ee23f3dc",
+        "audio_url": "audio/word_audio/611.m4a",
+        "correct_answer": "Con cừu",
+        "option1": "Con dê",
+        "option2": "Con bò",
+        "option3": "Con cừu",
+        "option4": "Con nghé"
+    },
+    {
+        "id": "29089267-d525-42a3-94e1-9e20ad506dbd",
+        "audio_url": "audio/word_audio/119.m4a",
+        "correct_answer": "Mùa hè trời nóng",
+        "option1": "Mùa hè trời nóng",
+        "option2": "Mùa hè oi bức",
+        "option3": "Mùa hè trời mưa",
+        "option4": "Mùa xuân trời mát"
+    },
+    {
+        "id": "2974675e-72d5-4c0c-a646-736d44c38c3d",
+        "audio_url": "audio/word_audio/234.m4a",
+        "correct_answer": "Quần áo",
+        "option1": "Quần áo",
+        "option2": "Quần tất",
+        "option3": "Quần váy",
+        "option4": "Áo quần"
+    },
+    {
+        "id": "29fb5a16-35ab-44af-9e07-bd3753b1e79d",
+        "audio_url": "audio/word_audio/636.m4a",
+        "correct_answer": "Con sói",
+        "option1": "Con cáo",
+        "option2": "Con chồn",
+        "option3": "Con sói",
+        "option4": "Con gà"
+    },
+    {
+        "id": "2b5f3500-3486-4ae4-b730-b550e08b58cf",
+        "audio_url": "audio/word_audio/106.m4a",
+        "correct_answer": "Con cóc",
+        "option1": "Con cóc",
+        "option2": "Con cọp",
+        "option3": "Con nhái",
+        "option4": "Con cua"
+    },
+    {
+        "id": "2be4a8bc-0afc-4f5b-9669-c787a5d66e59",
+        "audio_url": "audio/word_audio/32.m4a",
+        "correct_answer": "Ngọn gió mát",
+        "option1": "Ngọn gió mát",
+        "option2": "Ngọn gió nóng",
+        "option3": "Ngọn gió nhẹ",
+        "option4": "Ngọn gió lạnh"
+    },
+    {
+        "id": "2d3d23bd-7ef8-4260-9f5e-993a6d38efe7",
+        "audio_url": "audio/word_audio/24.m4a",
+        "correct_answer": "Trời tối",
+        "option1": "Trời tối",
+        "option2": "Trời sáng",
+        "option3": "Trời mưa",
+        "option4": "Trời nắng"
+    },
+    {
+        "id": "2dbe563d-b9d0-40e1-9333-b9424a570d93",
+        "audio_url": "audio/word_audio/40.m4a",
+        "correct_answer": "Chiều nay",
+        "option1": "Chiều tối",
+        "option2": "Chiều nay",
+        "option3": "Tối nay",
+        "option4": "Sáng nay"
+    },
+    {
+        "id": "2dd18c92-59d0-4057-8e55-158b74167d97",
+        "audio_url": "audio/word_audio/97.m4a",
+        "correct_answer": "Ăn cháo",
+        "option1": "Ăn cơm",
+        "option2": "Ăn phở",
+        "option3": "Ăn mì",
+        "option4": "Ăn cháo"
+    },
+    {
+        "id": "2ddf3e56-af9d-4ce8-befc-2d7bbbf54a3a",
+        "audio_url": "audio/word_audio/605.m4a",
+        "correct_answer": "Mặt mèo",
+        "option1": "Con mèo",
+        "option2": "Con cún",
+        "option3": "Chó mèo",
+        "option4": "Mặt mèo"
+    },
+    {
+        "id": "2e1bb1f1-8565-4ccb-af7a-e306014f76c5",
+        "audio_url": "audio/word_audio/269.m4a",
+        "correct_answer": "Cô gái",
+        "option1": "Cô gái",
+        "option2": "Thiếu nữ",
+        "option3": "Em gái",
+        "option4": "Quý cô"
+    },
+    {
+        "id": "2e4414d1-c708-430c-9cb0-8c2b1158b4cf",
+        "audio_url": "audio/word_audio/221.m4a",
+        "correct_answer": "Ăn cháo",
+        "option1": "Ăn cháo",
+        "option2": "Ăn phở",
+        "option3": "Ăn cơm",
+        "option4": "Ăn canh"
+    },
+    {
+        "id": "2ea850f1-769c-4054-bd7d-a380462fa6fa",
+        "audio_url": "audio/word_audio/111.m4a",
+        "correct_answer": "Con bò ăn cỏ",
+        "option1": "Con bò ăn cò",
+        "option2": "Con bò ăn cỏ",
+        "option3": "Con trâu ăn cỏ",
+        "option4": "Con bò uống nước"
+    },
+    {
+        "id": "30477727-17fc-463e-8f4c-2e1007c25c68",
+        "audio_url": "audio/word_audio/257.m4a",
+        "correct_answer": "Ăn sáng",
+        "option1": "Ăn sáng",
+        "option2": "Dùng sáng",
+        "option3": "Ăn trưa",
+        "option4": "Ăn nhẹ"
+    },
+    {
+        "id": "30e06d1a-bd18-468f-a98b-311b7c93ad94",
+        "audio_url": "audio/word_audio/88.m4a",
+        "correct_answer": "Mùa đông trời lạnh",
+        "option1": "Mùa hè trời nóng",
+        "option2": "Mùa xuân trời mát",
+        "option3": "Mùa thu trời dịu",
+        "option4": "Mùa đông trời lạnh"
+    },
+    {
+        "id": "31687f90-dc08-4b30-bcf8-dec673275652",
+        "audio_url": "audio/word_audio/242.m4a",
+        "correct_answer": "Cái bát ăn cơm",
+        "option1": "Cái bát ăn cơm",
+        "option2": "Cái bát ăn canh",
+        "option3": "Cái bát nhỏ",
+        "option4": "Cái chén ăn cơm"
+    },
+    {
+        "id": "31bccf4b-c325-4d11-b22b-40ade521ed17",
+        "audio_url": "audio/word_audio/171.m4a",
+        "correct_answer": "Vòi nước",
+        "option1": "Vòi nước",
+        "option2": "Vòi Voi",
+        "option3": "dội nước",
+        "option4": "Cốc nước"
+    },
+    {
+        "id": "33fdbcbd-d01e-4080-a5d0-1b3f278fc813",
+        "audio_url": "audio/word_audio/270.m4a",
+        "correct_answer": "Ngôi nhà",
+        "option1": "Ngôi nhà",
+        "option2": "Căn nhà",
+        "option3": "Ngôi mộ",
+        "option4": "Ngôi chùa"
+    },
+    {
+        "id": "350358c3-1b8f-41c7-868c-48bb9a1f6aed",
+        "audio_url": "audio/word_audio/264.m4a",
+        "correct_answer": "Bàn ăn cơm",
+        "option1": "Ghế ăn cơm",
+        "option2": "Bàn học sinh",
+        "option3": "Bàn ăn cơm",
+        "option4": "Đang ăn cơm"
+    },
+    {
+        "id": "3859b025-f435-4272-9f38-0ddd4010fed6",
+        "audio_url": "audio/word_audio/217.m4a",
+        "correct_answer": "Mùa đông trời lạnh",
+        "option1": "Mùa đông trời lạnh",
+        "option2": "Mùa đông trời nóng",
+        "option3": "Mùa hè trời lạnh",
+        "option4": "Mùa xuân trời lạnh"
+    },
+    {
+        "id": "3d64aa46-85ca-4f13-89df-c607a2e96a86",
+        "audio_url": "audio/word_audio/220.m4a",
+        "correct_answer": "Mất nước",
+        "option1": "Mất nước",
+        "option2": "Khát nước",
+        "option3": "Hết nước",
+        "option4": "Bị mất nước"
+    },
+    {
+        "id": "3ddb97f7-6712-4609-9c40-ca311e25ac4c",
+        "audio_url": "audio/word_audio/257.m4a",
+        "correct_answer": "Ăn sáng",
+        "option1": "Ăn sáng",
+        "option2": "Uống sữa",
+        "option3": "Trời sáng",
+        "option4": "Bữa sáng"
+    },
+    {
+        "id": "3f6c1cde-9f27-4114-9214-8765d966bea5",
+        "audio_url": "audio/word_audio/77.m4a",
+        "correct_answer": "Cắt tóc",
+        "option1": "Cắt móng",
+        "option2": "Cạo tóc",
+        "option3": "Gội đầu",
+        "option4": "Cắt tóc"
+    },
+    {
+        "id": "3fc2ca64-7cf5-4eca-8897-cd5c315d0b17",
+        "audio_url": "audio/word_audio/152.m4a",
+        "correct_answer": "Chàng trai",
+        "option1": "Chàng trai",
+        "option2": "Cậu bé",
+        "option3": "trồng cây",
+        "option4": "Anh bạn"
+    },
+    {
+        "id": "407edb53-b26d-4818-9ef3-1db0166a22c4",
+        "audio_url": "audio/word_audio/623.m4a",
+        "correct_answer": "Nón bảo hộ",
+        "option1": "Mũ bảo hiểm",
+        "option2": "Nón bảo hộ",
+        "option3": "Mũ an toàn",
+        "option4": "Nón bảo hiểm"
+    },
+    {
+        "id": "40a42f5d-3550-42b7-8c30-cff2ee653bfb",
+        "audio_url": "audio/word_audio/635.m4a",
+        "correct_answer": "Quả cam",
+        "option1": "Cái chổi",
+        "option2": "Củ tỏi",
+        "option3": "Quả ổi",
+        "option4": "Quả cam"
+    },
+    {
+        "id": "43d284bc-80d7-4bf6-90b7-2ad568c4dc9d",
+        "audio_url": "audio/word_audio/100.m4a",
+        "correct_answer": "Con lợn",
+        "option1": "Con dê",
+        "option2": "Con bò",
+        "option3": "Con gà",
+        "option4": "Con lợn"
+    },
+    {
+        "id": "45421aac-376c-49f1-8c65-f4a353656a1d",
+        "audio_url": "audio/word_audio/87.m4a",
+        "correct_answer": "Mưa gió",
+        "option1": "Mưa gió",
+        "option2": "Mưa đá",
+        "option3": "Mưa phùn",
+        "option4": "Mùa xuân"
+    },
+    {
+        "id": "458cc10d-b920-4884-b732-2a0ef37ebe82",
+        "audio_url": "audio/word_audio/127.m4a",
+        "correct_answer": "Con gấu",
+        "option1": "Con gấu",
+        "option2": "Con trâu",
+        "option3": "Con chó",
+        "option4": "Lon ton"
+    },
+    {
+        "id": "4661d87d-d9fc-4cdc-a51c-ed67c217051f",
+        "audio_url": "audio/word_audio/51.m4a",
+        "correct_answer": "Chiều tối.",
+        "option1": "Chiều tối.",
+        "option2": "Buổi chiều",
+        "option3": "Sáng sớm",
+        "option4": "Tối muộn"
+    },
+    {
+        "id": "48d49988-7fd1-46aa-8dfe-b6ff250dcc1f",
+        "audio_url": "audio/word_audio/76.m4a",
+        "correct_answer": "Con mặc 2 áo",
+        "option1": "Con mặc 2 ảo",
+        "option2": "Con mắc 2 áo",
+        "option3": "Con mặc 1 áo",
+        "option4": "Con mặc 2 áo"
+    },
+    {
+        "id": "49e3d4ce-ee28-4074-bf16-65e9d9ec0f1b",
+        "audio_url": "audio/word_audio/110.m4a",
+        "correct_answer": "Con chó màu đen",
+        "option1": "Con chó màu đen",
+        "option2": "Con mèo màu đen",
+        "option3": "Con chó mâu xám",
+        "option4": "Con gấu màu đen"
+    },
+    {
+        "id": "4a1d21e6-cec6-402f-a800-26d12c31127b",
+        "audio_url": "audio/word_audio/36.m4a",
+        "correct_answer": "Trời tối",
+        "option1": "Trời tối",
+        "option2": "Trời sáng",
+        "option3": "Trời mưa",
+        "option4": "Trời đẹp"
+    },
+    {
+        "id": "4a61b596-07cf-4151-a0e1-d5f92b6c7121",
+        "audio_url": "audio/word_audio/420.m4a",
+        "correct_answer": "Hà Nội",
+        "option1": "Hà Nam",
+        "option2": "Hà Tĩnh",
+        "option3": "Hà Nội",
+        "option4": "Hà còi"
+    },
+    {
+        "id": "4abddb0c-34ee-4ace-af4b-30a0dc99c061",
+        "audio_url": "audio/word_audio/31.m4a",
+        "correct_answer": "ngày mai",
+        "option1": "ngày mai",
+        "option2": "ngày hôm nay",
+        "option3": "ngày hôm qua",
+        "option4": "ngày kia"
+    },
+    {
+        "id": "4b325af4-de3f-4f9e-870c-5191c2cd84b9",
+        "audio_url": "audio/word_audio/114.m4a",
+        "correct_answer": "Gia đình",
+        "option1": "Gia đình",
+        "option2": "Gió đêm",
+        "option3": "Giá đỡ",
+        "option4": "Ngôi nhà"
+    },
+    {
+        "id": "4b86cea5-67b3-46f5-9763-5f6929465453",
+        "audio_url": "audio/word_audio/253.m4a",
+        "correct_answer": "Vòi nước",
+        "option1": "Vòi nước",
+        "option2": "Vòi sen",
+        "option3": "Bơm nước",
+        "option4": "Giàn nước"
+    },
+    {
+        "id": "4c93dcb6-dcae-44cd-becc-4a230eb834b7",
+        "audio_url": "audio/word_audio/265.m4a",
+        "correct_answer": "Con nít",
+        "option1": "Con  khỉ",
+        "option2": "Con nít",
+        "option3": "Thiếu nhi",
+        "option4": "Trẻ nhỏ"
+    },
+    {
+        "id": "4ea64fc8-113d-4de4-9932-ec71709c3e76",
+        "audio_url": "audio/word_audio/408.m4a",
+        "correct_answer": "Ninh Bình",
+        "option1": "Quảng Ninh",
+        "option2": "Ninh Bình",
+        "option3": "Nam Ninh",
+        "option4": "Hòa Bình"
+    },
+    {
+        "id": "4ecbb6d3-f05d-4771-b837-df32fea6cb54",
+        "audio_url": "audio/word_audio/262.m4a",
+        "correct_answer": "Kẻ trộm",
+        "option1": "Kẻ trộm",
+        "option2": "Tên cướp",
+        "option3": "Kẻ xấu",
+        "option4": "Kẻ gian"
+    },
+    {
+        "id": "53f10685-e681-4d1a-991b-a69e6bd38ffa",
+        "audio_url": "audio/word_audio/2.m4a",
+        "correct_answer": "Thái Lan",
+        "option1": "Thái Lan",
+        "option2": "Đài Loan",
+        "option3": "Việt Nam",
+        "option4": "Thái Bình"
+    },
+    {
+        "id": "5466f768-a2e9-4853-82db-4d59b47c2ae1",
+        "audio_url": "audio/word_audio/627.m4a",
+        "correct_answer": "Giày da",
+        "option1": "cái giày",
+        "option2": "Đôi dép",
+        "option3": "Đôi giày",
+        "option4": "Giày da"
+    },
+    {
+        "id": "54e3f777-740f-4e43-9125-d17273db1e58",
+        "audio_url": "audio/word_audio/215.m4a",
+        "correct_answer": "Trời mùa xuân",
+        "option1": "Trời mùa xuân",
+        "option2": "Trời mùa hè",
+        "option3": "Trời mùa đông",
+        "option4": "Trời mùa thu"
+    },
+    {
+        "id": "55a16154-6155-4d0c-bdac-b7c74ea95ae1",
+        "audio_url": "audio/word_audio/69.m4a",
+        "correct_answer": "Ngày hội",
+        "option1": "Ngày chơi",
+        "option2": "Ngày họp",
+        "option3": "Ngày giỗ",
+        "option4": "Ngày hội"
+    },
+    {
+        "id": "560da422-2e69-42ae-9638-362ffbca1230",
+        "audio_url": "audio/word_audio/39.m4a",
+        "correct_answer": "cơn mưa rào",
+        "option1": "cơn mưa rào",
+        "option2": "cơn mưa phùn",
+        "option3": "cơn gió rào",
+        "option4": "cơn bão rào"
+    },
+    {
+        "id": "5639b9d0-5866-4c81-8ce5-9b540a919429",
+        "audio_url": "audio/word_audio/233.m4a",
+        "correct_answer": "Đám mây",
+        "option1": "Đám mây",
+        "option2": "Mây bay",
+        "option3": "Đám cỏ",
+        "option4": "Đám cưới"
+    },
+    {
+        "id": "56e23989-18ea-4cfc-b881-75fa3ddc1f5e",
+        "audio_url": "audio/word_audio/454.m4a",
+        "correct_answer": "Cửa sổ",
+        "option1": "Cánh cửa",
+        "option2": "Cửa đi",
+        "option3": "Cửa sổ",
+        "option4": "Cửa chính"
+    },
+    {
+        "id": "576a4c02-3dcd-4ed6-96c8-3bebfaed5bc0",
+        "audio_url": "audio/word_audio/11.m4a",
+        "correct_answer": "Buổi tối",
+        "option1": "Buổi tối",
+        "option2": "Buổi sáng",
+        "option3": "Buổi trưa",
+        "option4": "Buổi chiều"
+    },
+    {
+        "id": "57cf89e1-5d4d-41d0-9428-8f215ecc7ff8",
+        "audio_url": "audio/word_audio/42.m4a",
+        "correct_answer": "Bóng điện",
+        "option1": "Đèn bàn",
+        "option2": "Bóng điện",
+        "option3": "Đèn điện",
+        "option4": "Bóng đèn"
+    },
+    {
+        "id": "57e986c4-de6d-49b8-b7e6-f7f4b3be95fb",
+        "audio_url": "audio/word_audio/59.m4a",
+        "correct_answer": "Cái bút",
+        "option1": "Cái kéo",
+        "option2": "Cái thước",
+        "option3": "Cái bút",
+        "option4": "Cái tẩy"
+    },
+    {
+        "id": "583b1b30-8bad-4b94-854c-fe0bbb9b5994",
+        "audio_url": "audio/word_audio/73.m4a",
+        "correct_answer": "Trời tối",
+        "option1": "Trời mờ",
+        "option2": "Trời sáng",
+        "option3": "Trời tắt",
+        "option4": "Trời tối"
+    },
+    {
+        "id": "590cd024-4ed9-4d81-a2cb-12718b27a943",
+        "audio_url": "audio/word_audio/41.m4a",
+        "correct_answer": "Quyển lịch",
+        "option1": "Tờ lịch",
+        "option2": "Tờ báo",
+        "option3": "Quyển lịch",
+        "option4": "Quyển sách"
+    },
+    {
+        "id": "5978d9b9-65a2-48e3-8c9c-8f62a4e238f4",
+        "audio_url": "audio/word_audio/29.m4a",
+        "correct_answer": "Trưa hôm nay",
+        "option1": "Trưa hôm nay",
+        "option2": "Sáng hôm nay",
+        "option3": "Chiều hôm nay",
+        "option4": "Tối hôm nay"
+    },
+    {
+        "id": "5b20e31a-e372-4e10-bfab-a36c04ac754e",
+        "audio_url": "audio/word_audio/628.m4a",
+        "correct_answer": "Trà xanh",
+        "option1": "Nước chè",
+        "option2": "Nước lọc",
+        "option3": "Trà xanh",
+        "option4": "Nước trà"
+    },
+    {
+        "id": "5b62781e-d25b-400e-97c9-c2b43d595ecf",
+        "audio_url": "audio/word_audio/87.m4a",
+        "correct_answer": "Mưa gió",
+        "option1": "Nắng gió",
+        "option2": "Mưa to",
+        "option3": "Gió bão",
+        "option4": "Mưa gió"
+    },
+    {
+        "id": "5edb7b49-e427-4390-b5ae-3d1df87743c1",
+        "audio_url": "audio/word_audio/612.m4a",
+        "correct_answer": "Con heo rừng",
+        "option1": "Con lợn nhà",
+        "option2": "Con lợn rừng non",
+        "option3": "Con heo rừng",
+        "option4": "Con lợn rừng"
+    },
+    {
+        "id": "5f1dd9b6-9174-43b2-aae1-f391a63959fe",
+        "audio_url": "audio/word_audio/604.m4a",
+        "correct_answer": "Bông hoa hồng",
+        "option1": "Cây hoa hồng",
+        "option2": "Cây hoa lan",
+        "option3": "Bông hoa hồng",
+        "option4": "Cây hoa đào"
+    },
+    {
+        "id": "5f61f571-aea5-45ce-8c75-da922762843c",
+        "audio_url": "audio/word_audio/603.m4a",
+        "correct_answer": "Con nhỏ",
+        "option1": "Con nít",
+        "option2": "Trẻ con",
+        "option3": "Con nhỏ",
+        "option4": "Thiếu nhi"
+    },
+    {
+        "id": "6198a1fb-3f5c-4222-a40b-5b3c0413a20a",
+        "audio_url": "audio/word_audio/116.m4a",
+        "correct_answer": "Mặt trăng",
+        "option1": "Mặt trăng",
+        "option2": "Mặt trời",
+        "option3": "Khuôn mặt",
+        "option4": "Bầu trời"
+    },
+    {
+        "id": "61e26408-145f-4fd0-8951-979130170834",
+        "audio_url": "audio/word_audio/37.m4a",
+        "correct_answer": "Trời",
+        "option1": "Trời",
+        "option2": "Mây",
+        "option3": "Gió",
+        "option4": "Nắng"
+    },
+    {
+        "id": "627bfb00-7c74-40e4-ae72-0eb7f59724e1",
+        "audio_url": "audio/word_audio/278.m4a",
+        "correct_answer": "Mùa hè",
+        "option1": "Mùa hè",
+        "option2": "Vào hè",
+        "option3": "Mùa đông",
+        "option4": "Mùa xuân"
+    },
+    {
+        "id": "6417957e-be5b-42a5-b620-a57d6a563af3",
+        "audio_url": "audio/word_audio/44.m4a",
+        "correct_answer": "Nặng nhọc",
+        "option1": "Khó khăn",
+        "option2": "Mệt nhọc",
+        "option3": "Nhẹ nhàng",
+        "option4": "Nặng nhọc"
+    },
+    {
+        "id": "6469f801-4c07-4ccd-a1dd-1a9c12ddd173",
+        "audio_url": "audio/word_audio/470.m4a",
+        "correct_answer": "Chó sói",
+        "option1": "Chó nhà",
+        "option2": "Chó con",
+        "option3": "Chó sói",
+        "option4": "Chó cỏ"
+    },
+    {
+        "id": "646e96cb-9dc5-42d2-a26e-e5767d771f0f",
+        "audio_url": "audio/word_audio/26.m4a",
+        "correct_answer": "Tối nay",
+        "option1": "Tối nay",
+        "option2": "Sáng nay",
+        "option3": "Chiều nay",
+        "option4": "Tối mai"
+    },
+    {
+        "id": "655dce62-89a5-4a91-a416-fd7484f4aa4a",
+        "audio_url": "audio/word_audio/148.m4a",
+        "correct_answer": "Trời hôm nay mưa",
+        "option1": "Trời hôm nay mưa",
+        "option2": "Trời hôm nay ẩm",
+        "option3": "Trời hôm nay lạnh",
+        "option4": "Trời hôm nay nóng"
+    },
+    {
+        "id": "685c5332-b694-416c-acc7-968960ab7d6f",
+        "audio_url": "audio/word_audio/70.m4a",
+        "correct_answer": "Máy tính bảng",
+        "option1": "Máy tính bàn",
+        "option2": "Máy tính bàng",
+        "option3": "Máy tính bản",
+        "option4": "Máy tính bảng"
+    },
+    {
+        "id": "69fde5f3-3938-400b-b3ac-7249cfbea521",
+        "audio_url": "audio/word_audio/103.m4a",
+        "correct_answer": "Con vịt đang bơi",
+        "option1": "Con vịt đang bay",
+        "option2": "Con vịt đang ăn",
+        "option3": "Con vịt đang chạy",
+        "option4": "Con vịt đang bơi"
+    },
+    {
+        "id": "6c150e39-981a-4f0f-b1a2-21ec92296225",
+        "audio_url": "audio/word_audio/153.m4a",
+        "correct_answer": "Mọi người",
+        "option1": "Mọi người",
+        "option2": "Ba người",
+        "option3": "Một người",
+        "option4": "Người ta"
+    },
+    {
+        "id": "6de8df54-3882-4827-a87a-5f22735f7bd9",
+        "audio_url": "audio/word_audio/631.m4a",
+        "correct_answer": "Con heo",
+        "option1": "Con lợn",
+        "option2": "Con heo",
+        "option3": "Con bò",
+        "option4": "Con dê"
+    },
+    {
+        "id": "6def189f-3a08-421f-8188-384d00f391e3",
+        "audio_url": "audio/word_audio/126.m4a",
+        "correct_answer": "Tai nghe",
+        "option1": "Tai nghe",
+        "option2": "Cái tai",
+        "option3": "Tai chó",
+        "option4": "Tay chân"
+    },
+    {
+        "id": "6e178366-e174-4c8f-9835-17324329d2c3",
+        "audio_url": "audio/word_audio/473.m4a",
+        "correct_answer": "Bình đựng nước",
+        "option1": "Ly uống nước",
+        "option2": "Cốc cà phê",
+        "option3": "Bình đựng nước",
+        "option4": "Bình nước lọc"
+    },
+    {
+        "id": "6e77ee63-911c-469a-a1c3-1cfe140f9cbb",
+        "audio_url": "audio/word_audio/182.m4a",
+        "correct_answer": "Về quê chơi",
+        "option1": "Về quê chơi",
+        "option2": "Về quê đi",
+        "option3": "Vào nhà chơi",
+        "option4": "Về quê thôi"
+    },
+    {
+        "id": "700463a3-258c-49be-9315-702ca63bd88b",
+        "audio_url": "audio/word_audio/417.m4a",
+        "correct_answer": "Mọc răng",
+        "option1": "Sâu răng",
+        "option2": "Nhổ răng",
+        "option3": "Mọc răng",
+        "option4": "Đau răng"
+    },
+    {
+        "id": "70675cef-1567-4b04-a868-d268ac590946",
+        "audio_url": "audio/word_audio/246.m4a",
+        "correct_answer": "Sấm chớp đáng sợ",
+        "option1": "Sấm chớp đáng sợ",
+        "option2": "Lốc xoáy đáng sợ",
+        "option3": "Mưa to đáng sợ",
+        "option4": "Sấm chớp dữ dội"
+    },
+    {
+        "id": "71dc05c2-6fe2-4463-87ac-1b856147a184",
+        "audio_url": "audio/word_audio/45.m4a",
+        "correct_answer": "Lớp học",
+        "option1": "Lớp vẽ",
+        "option2": "Lớp nhạc",
+        "option3": "Phòng học",
+        "option4": "Lớp học"
+    },
+    {
+        "id": "72ae8473-6784-49fe-9540-1b5a28e73691",
+        "audio_url": "audio/word_audio/162.m4a",
+        "correct_answer": "Ông mặt trời",
+        "option1": "Ông mặt trời",
+        "option2": "Mặt trời đỏ",
+        "option3": "Trời đang nắng",
+        "option4": "Ông trời"
+    },
+    {
+        "id": "72b4a5f9-08ff-49b4-a647-60f773114b06",
+        "audio_url": "audio/word_audio/237.m4a",
+        "correct_answer": "Cái nồi",
+        "option1": "Cái nồi",
+        "option2": "Nồi cơm",
+        "option3": "Nồi canh",
+        "option4": "Cái niêu"
+    },
+    {
+        "id": "740146d0-2c4d-4736-bce9-afc6cebde1ff",
+        "audio_url": "audio/word_audio/15.m4a",
+        "correct_answer": "trưa nay",
+        "option1": "trưa nay",
+        "option2": "sáng nay",
+        "option3": "tối nay",
+        "option4": "chiều nay"
+    },
+    {
+        "id": "7454d547-a03c-4504-894b-b958b4f30036",
+        "audio_url": "audio/word_audio/57.m4a",
+        "correct_answer": "Đồi núi",
+        "option1": "Núi cao",
+        "option2": "Đồi núi",
+        "option3": "Sườn đồi",
+        "option4": "Đồng bằng"
+    },
+    {
+        "id": "768ae22b-ed87-436c-8611-62e26e45ad23",
+        "audio_url": "audio/word_audio/225.m4a",
+        "correct_answer": "Nước lọc",
+        "option1": "Nước lọc",
+        "option2": "Nước chè",
+        "option3": "Nước máy",
+        "option4": "Nước uống"
+    },
+    {
+        "id": "7817df26-1180-4efe-b3cd-65d583519daa",
+        "audio_url": "audio/word_audio/79.m4a",
+        "correct_answer": "Trời rét",
+        "option1": "Trời nóng",
+        "option2": "Trời mưa",
+        "option3": "Trời nắng",
+        "option4": "Trời rét"
+    },
+    {
+        "id": "79514653-a6d7-40c5-80e2-75d56a76e5ff",
+        "audio_url": "audio/word_audio/178.m4a",
+        "correct_answer": "Tàu hỏa",
+        "option1": "Tàu hỏa",
+        "option2": "Tàu lửa",
+        "option3": "Tàu bay",
+        "option4": "Tàu Hũ"
+    },
+    {
+        "id": "79b0203c-a033-4ebc-8430-219c7ae4c42e",
+        "audio_url": "audio/word_audio/175.m4a",
+        "correct_answer": "Ăn cơm tối",
+        "option1": "Ăn cơm tối",
+        "option2": "Ăn cơm Trưa",
+        "option3": "Ăn cơm chiều",
+        "option4": "Ăn cơm rồi"
+    },
+    {
+        "id": "79c13970-0630-4e03-bd87-ce7b6e60c5d9",
+        "audio_url": "audio/word_audio/21.m4a",
+        "correct_answer": "Trưa hôm qua!",
+        "option1": "Trưa hôm qua!",
+        "option2": "Trưa hôm nay!",
+        "option3": "Sáng hôm qua!",
+        "option4": "Tối hôm qua!"
+    },
+    {
+        "id": "7be13061-3262-48e8-a39e-321dde59e60e",
+        "audio_url": "audio/word_audio/283.m4a",
+        "correct_answer": "Rau muống",
+        "option1": "Rau muống",
+        "option2": "Rau Má",
+        "option3": "Rau cần",
+        "option4": "Rau ngót"
+    },
+    {
+        "id": "7edfbfda-39a2-4ec6-80d2-dddbb3cd5476",
+        "audio_url": "audio/word_audio/47.m4a",
+        "correct_answer": "Bà lão",
+        "option1": "Cô giáo",
+        "option2": "Cụ bà",
+        "option3": "Ông lão",
+        "option4": "Bà lão"
+    },
+    {
+        "id": "7f36e695-a782-4278-a2c7-955428d1b899",
+        "audio_url": "audio/word_audio/435.m4a",
+        "correct_answer": "Bút chì",
+        "option1": "Bút bi",
+        "option2": "Bút máy",
+        "option3": "Bút chì",
+        "option4": "Bút mực"
+    },
+    {
+        "id": "7f4633f8-40c7-4f8f-aa7d-bb26e9115a8d",
+        "audio_url": "audio/word_audio/72.m4a",
+        "correct_answer": "Trời sáng",
+        "option1": "Trời sảng",
+        "option2": "Trời tắt",
+        "option3": "Trời mưa",
+        "option4": "Trời sáng"
+    },
+    {
+        "id": "7fbe0931-e7e9-49ae-b423-7f54fe439727",
+        "audio_url": "audio/word_audio/183.m4a",
+        "correct_answer": "Ngủ gật",
+        "option1": "Ngủ gật",
+        "option2": "Ngủ đông",
+        "option3": "Ngủ say",
+        "option4": "Ngủ nướng"
+    },
+    {
+        "id": "81e161c1-1678-46b8-b99f-600716f5f05f",
+        "audio_url": "audio/word_audio/428.m4a",
+        "correct_answer": "Con quạ",
+        "option1": "Con sáo",
+        "option2": "Con vạc",
+        "option3": "Con quạ",
+        "option4": "Con cò"
+    },
+    {
+        "id": "81ede319-2cfe-4a8e-9e46-5a8c7e649f00",
+        "audio_url": "audio/word_audio/601.m4a",
+        "correct_answer": "Ánh nắng",
+        "option1": "Ánh nắng",
+        "option2": "Ánh đèn",
+        "option3": "Ánh trăng",
+        "option4": "Ánh sáng"
+    },
+    {
+        "id": "8221f072-3f2e-45e9-9f0c-34e199951452",
+        "audio_url": "audio/word_audio/202.m4a",
+        "correct_answer": "Cầu vồng đẹp quá",
+        "option1": "Cầu vồng đẹp quá",
+        "option2": "Cầu vồng rực rỡ",
+        "option3": "Cầu vồng sáng đẹp",
+        "option4": "Cầu vồng nhiều màu"
+    },
+    {
+        "id": "832fa842-54fd-4930-82c9-325fac4d9f93",
+        "audio_url": "audio/word_audio/117.m4a",
+        "correct_answer": "Con nhím",
+        "option1": "Con nhím",
+        "option2": "Con chim",
+        "option3": "Con sóc",
+        "option4": "Con mèo"
+    },
+    {
+        "id": "83da40a1-535d-463c-ad61-877376833be9",
+        "audio_url": "audio/word_audio/60.m4a",
+        "correct_answer": "Cánh đồng",
+        "option1": "Cánh rừng",
+        "option2": "Cánh đồng",
+        "option3": "Bãi biển",
+        "option4": "Đồng lúa"
+    },
+    {
+        "id": "8505c116-5a69-4c91-8d59-59c8202fe218",
+        "audio_url": "audio/word_audio/39.m4a",
+        "correct_answer": "Cơn mưa rào",
+        "option1": "Cơn mưa nhỏ",
+        "option2": "Trận mưa rào",
+        "option3": "Cơn gió rào",
+        "option4": "Cơn mưa rào"
+    },
+    {
+        "id": "86c557c4-cadb-4bdc-94ab-debc104f5370",
+        "audio_url": "audio/word_audio/618.m4a",
+        "correct_answer": "Trời rất xấu",
+        "option1": "Trời rất đẹp",
+        "option2": "Trời rất xấu",
+        "option3": "Trời rất nóng",
+        "option4": "Trời rất lạnh"
+    },
+    {
+        "id": "87afb6fa-147e-4ec8-b39e-a474ff6b76c1",
+        "audio_url": "audio/word_audio/227.m4a",
+        "correct_answer": "Con dê",
+        "option1": "Con dế",
+        "option2": "Con dê",
+        "option3": "Con bò",
+        "option4": "Con bê"
+    },
+    {
+        "id": "88b5b767-bf2a-4037-851f-ce64f02a801d",
+        "audio_url": "audio/word_audio/63.m4a",
+        "correct_answer": "Con chó sói",
+        "option1": "Con chó săn",
+        "option2": "Con cọ sói",
+        "option3": "Con chó rừng",
+        "option4": "Con chó sói"
+    },
+    {
+        "id": "8948f60e-77b2-4f0f-9ae1-35f164fb98d2",
+        "audio_url": "audio/word_audio/58.m4a",
+        "correct_answer": "Bãi cỏ",
+        "option1": "Bãi đất",
+        "option2": "Bãi cỏ",
+        "option3": "Rừng cây",
+        "option4": "Cánh đồng"
+    },
+    {
+        "id": "898696cc-934f-4333-a836-b6883c4c6200",
+        "audio_url": "audio/word_audio/258.m4a",
+        "correct_answer": "Làng quê",
+        "option1": "Làng mạc",
+        "option2": "Làng xóm",
+        "option3": "Làng quê",
+        "option4": "Rượu quê"
+    },
+    {
+        "id": "899e5235-6bb9-4008-afc1-fe5f9438d2c6",
+        "audio_url": "audio/word_audio/105.m4a",
+        "correct_answer": "Cái diều",
+        "option1": "Cái diều",
+        "option2": "Con diều",
+        "option3": "Cái lá",
+        "option4": "Cái quạt"
+    },
+    {
+        "id": "8ad5a80b-8c29-4caa-a923-85d7f48b4651",
+        "audio_url": "audio/word_audio/75.m4a",
+        "correct_answer": "Buổi tối",
+        "option1": "Buổi sáng",
+        "option2": "Buổi trưa",
+        "option3": "Buổi chiều",
+        "option4": "Buổi tối"
+    },
+    {
+        "id": "8b62d72f-e0ec-4669-b0d7-bb504003591b",
+        "audio_url": "audio/word_audio/292.m4a",
+        "correct_answer": "Quyển vở",
+        "option1": "Quyển vở",
+        "option2": "Quyển sổ",
+        "option3": "Quyển sách",
+        "option4": "Quyển truyện"
+    },
+    {
+        "id": "8c3ef23a-192c-43f2-a53c-8c5181d6cad8",
+        "audio_url": "audio/word_audio/132.m4a",
+        "correct_answer": "Nấu cơm",
+        "option1": "Nấu canh",
+        "option2": "Nấu cơm",
+        "option3": "Nấu nước",
+        "option4": "Ăn cơm"
+    },
+    {
+        "id": "8c439186-0e64-4d52-b6a0-4d7fc8cc4481",
+        "audio_url": "audio/word_audio/10.m4a",
+        "correct_answer": "Chiều Mát",
+        "option1": "Chiều Mát",
+        "option2": "Chiều Nắng",
+        "option3": "Buổi Trưa",
+        "option4": "Sáng Mát"
+    },
+    {
+        "id": "8c5e4cd3-3791-43d4-bac8-cb640e83b1af",
+        "audio_url": "audio/word_audio/433.m4a",
+        "correct_answer": "Cây mít",
+        "option1": "Cây xoài",
+        "option2": "Cây mít",
+        "option3": "Quả mít",
+        "option4": "Cây sấu"
+    },
+    {
+        "id": "8d138b4b-d648-46bb-9da0-a7d24f40554b",
+        "audio_url": "audio/word_audio/7.m4a",
+        "correct_answer": "Chiều tối nay",
+        "option1": "Chiều tối nay",
+        "option2": "Sáng mai",
+        "option3": "Trưa hôm nay",
+        "option4": "Tối hôm qua"
+    },
+    {
+        "id": "8d9b7515-70c3-4029-bb7c-67b3e06df4d6",
+        "audio_url": "audio/word_audio/250.m4a",
+        "correct_answer": "Quả đu đủ",
+        "option1": "Quả đu đủ",
+        "option2": "Cây đu đủ ",
+        "option3": "Con tu hú",
+        "option4": "Trái đu đủ"
+    },
+    {
+        "id": "8dc57e96-1ba9-4c7a-88ba-5ebc666a5454",
+        "audio_url": "audio/word_audio/213.m4a",
+        "correct_answer": "Nhà thờ",
+        "option1": "Nhà thờ",
+        "option2": "Nhà thợ",
+        "option3": "Nhà thóc",
+        "option4": "Nhà thơ"
+    },
+    {
+        "id": "8e93e6bc-1bcb-40d5-8cf9-b671c29b335d",
+        "audio_url": "audio/word_audio/78.m4a",
+        "correct_answer": "Cái điều hòa",
+        "option1": "Cái điều hoà",
+        "option2": "Cái quạt",
+        "option3": "Cái máy lạnh",
+        "option4": "Cái điều hòa"
+    },
+    {
+        "id": "8f1a60be-ea1a-403f-91e5-5f8785c48c11",
+        "audio_url": "audio/word_audio/244.m4a",
+        "correct_answer": "Chòm râu",
+        "option1": "Chòm râu",
+        "option2": "Râu dài",
+        "option3": "Vuốt râu",
+        "option4": "Mái tóc"
+    },
+    {
+        "id": "8f494f95-01aa-497b-89f9-e58a9f0ece3f",
+        "audio_url": "audio/word_audio/632.m4a",
+        "correct_answer": "Con sứa",
+        "option1": "Con cá",
+        "option2": "Con sứa",
+        "option3": "Con cua",
+        "option4": "Con trai"
+    },
+    {
+        "id": "8f6c212f-51df-464e-ac1d-45feec57cae6",
+        "audio_url": "audio/word_audio/188.m4a",
+        "correct_answer": "Ấm đun nước",
+        "option1": "Ấm đun nước",
+        "option2": "Nồi đun nước",
+        "option3": "Ấm nấu nước",
+        "option4": "Ấm  nước sôi"
+    },
+    {
+        "id": "8f9be50d-4a81-4da0-817b-2d513afe1091",
+        "audio_url": "audio/word_audio/610.m4a",
+        "correct_answer": "Máy lạnh",
+        "option1": "Máy in",
+        "option2": "Máy bay",
+        "option3": "Máy tính",
+        "option4": "Máy lạnh"
+    },
+    {
+        "id": "90e01567-6298-4b1e-97c6-4a6e6c8cb99b",
+        "audio_url": "audio/word_audio/467.m4a",
+        "correct_answer": "Bút chì",
+        "option1": "Bút lông",
+        "option2": "Bút mực",
+        "option3": "Bút chì",
+        "option4": "Bút bi"
+    },
+    {
+        "id": "928ac4b7-e1c8-4d9b-a30f-9826c9bcd6b1",
+        "audio_url": "audio/word_audio/249.m4a",
+        "correct_answer": "Nghĩa ở nhà N7",
+        "option1": "Nghĩa ở nhà N7",
+        "option2": "Nghĩa ở nhà N8",
+        "option3": "Nghĩa ở khu N7",
+        "option4": "Nghĩa về nhà N7"
+    },
+    {
+        "id": "928d1cec-6240-470e-aef9-72992ac7fddf",
+        "audio_url": "audio/word_audio/49.m4a",
+        "correct_answer": "Buổi Trưa",
+        "option1": "Chiều nay",
+        "option2": "Buổi sáng",
+        "option3": "Buổi Trưa",
+        "option4": "Buổi tối"
+    },
+    {
+        "id": "931faf2c-8e8e-4f2a-8a19-bafb6a78d261",
+        "audio_url": "audio/word_audio/232.m4a",
+        "correct_answer": "Tai nghe",
+        "option1": "Tai nghe",
+        "option2": "Loa nghe",
+        "option3": "Tay cầm",
+        "option4": "Tai thỏ"
+    },
+    {
+        "id": "93430567-aeec-439c-9b36-1890923d1233",
+        "audio_url": "audio/word_audio/431.m4a",
+        "correct_answer": "Mặt trời",
+        "option1": "Mặt trăng",
+        "option2": "trời tối",
+        "option3": "Mặt trời",
+        "option4": "Mặt người"
+    },
+    {
+        "id": "9551c785-4d51-479f-9a42-d7184fcb4c66",
+        "audio_url": "audio/word_audio/633.m4a",
+        "correct_answer": "Căn phòng",
+        "option1": "Căn hộ",
+        "option2": "Ngôi Nhà",
+        "option3": "Căn phòng",
+        "option4": "Tòa nhà"
+    },
+    {
+        "id": "9682de39-c934-474f-a7c6-d6f08881a835",
+        "audio_url": "audio/word_audio/53.m4a",
+        "correct_answer": "Mẹ đang xem điện thoại",
+        "option1": "Mẹ đang đọc sách",
+        "option2": "Mẹ đang xem điện thoại",
+        "option3": "Mẹ đang ngủ",
+        "option4": "Mẹ đang nấu ăn"
+    },
+    {
+        "id": "96b2df91-0128-4b11-8af9-6b02167c0dbd",
+        "audio_url": "audio/word_audio/66.m4a",
+        "correct_answer": "Hoàng Mai",
+        "option1": "Hoàng Hải",
+        "option2": "Hoàng Lan",
+        "option3": "Hoàng Nam",
+        "option4": "Hoàng Mai"
+    },
+    {
+        "id": "985f73ff-03b0-446b-8846-c1d8586fc8a1",
+        "audio_url": "audio/word_audio/123.m4a",
+        "correct_answer": "Chai nước lọc",
+        "option1": "Chai nước lọc",
+        "option2": "Bình nước lọc",
+        "option3": "Chai nước suối",
+        "option4": "Chai nước khoáng"
+    },
+    {
+        "id": "986934e7-9722-43a5-baa8-204c7f617013",
+        "audio_url": "audio/word_audio/245.m4a",
+        "correct_answer": "Quả cóc",
+        "option1": "Quả cóc",
+        "option2": "Cá lóc",
+        "option3": "Quả ổi",
+        "option4": "Con cóc"
+    },
+    {
+        "id": "9c7753a5-b209-4fe5-b70e-4feff6a3b027",
+        "audio_url": "audio/word_audio/254.m4a",
+        "correct_answer": "Cái gương",
+        "option1": "Cái gương",
+        "option2": "Cái kính",
+        "option3": "Tấm gương",
+        "option4": "Chiếc gương"
+    },
+    {
+        "id": "9cdf3297-1d99-439a-9645-ebb5edb0962e",
+        "audio_url": "audio/word_audio/269.m4a",
+        "correct_answer": "Cô gái",
+        "option1": "Cô gái",
+        "option2": "Cô giáo",
+        "option3": "Cô Hằng",
+        "option4": "cháu gái"
+    },
+    {
+        "id": "9dec421b-2ba7-4ae4-bb6b-c70626b0f9a1",
+        "audio_url": "audio/word_audio/55.m4a",
+        "correct_answer": "Phòng khách",
+        "option1": "Phòng khách",
+        "option2": "Phòng ngủ",
+        "option3": "Phòng tắm",
+        "option4": "Phòng ăn"
+    },
+    {
+        "id": "9e869b09-4e6c-4cb8-b669-73ec3c5ba0ad",
+        "audio_url": "audio/word_audio/229.m4a",
+        "correct_answer": "Đôi dép",
+        "option1": "Nồi tép",
+        "option2": "Đôi giày",
+        "option3": "Đôi dép",
+        "option4": "Đi dép"
+    },
+    {
+        "id": "9f6f3ff8-9799-4411-b0eb-0ea4c4df63fc",
+        "audio_url": "audio/word_audio/20.m4a",
+        "correct_answer": "Chiều qua",
+        "option1": "Chiều qua",
+        "option2": "Chiều nay",
+        "option3": "Chiều mai",
+        "option4": "Chiều hôm qua"
+    },
+    {
+        "id": "a107d08a-bc61-44a6-8ef9-08c7872f3863",
+        "audio_url": "audio/word_audio/62.m4a",
+        "correct_answer": "Cây cau",
+        "option1": "Cây cọ",
+        "option2": "Cây cau non",
+        "option3": "Cây cao",
+        "option4": "Cây cau"
+    },
+    {
+        "id": "a19ca11f-fdea-4746-bcd5-c2f626fc7b62",
+        "audio_url": "audio/word_audio/164.m4a",
+        "correct_answer": "Em gái con tinh nghịch",
+        "option1": "Em gái con tinh nghịch",
+        "option2": "Em gái con hiếu động",
+        "option3": "Em Ngọc Hà tinh nghịch",
+        "option4": "Chị gái con nghịch ngợm"
+    },
+    {
+        "id": "a2438001-42d8-457c-9538-d863f13019e0",
+        "audio_url": "audio/word_audio/19.m4a",
+        "correct_answer": "Trời sáng nay nóng",
+        "option1": "Trời sáng nay nóng",
+        "option2": "Trời sáng nay mát",
+        "option3": "Trời sáng nay lạnh",
+        "option4": "Trời tối nay nóng"
+    },
+    {
+        "id": "a4e1eee8-3d35-4ff0-ac87-434d2dc63108",
+        "audio_url": "audio/word_audio/102.m4a",
+        "correct_answer": "Xe đạp 2 bánh",
+        "option1": "Xe máy 2 bánh",
+        "option2": "Xe đạp 3 bánh",
+        "option3": "Xe hơi 2 bánh",
+        "option4": "Xe đạp 2 bánh"
+    },
+    {
+        "id": "a564653e-b4f3-4587-acb1-a88a5d8fb761",
+        "audio_url": "audio/word_audio/81.m4a",
+        "correct_answer": "Mùa Đông",
+        "option1": "Mùa Hè",
+        "option2": "Mùa Xuân",
+        "option3": "Mùa Thu",
+        "option4": "Mùa Đông"
+    },
+    {
+        "id": "a58bda8f-1d47-4bf5-b417-3fb413a83038",
+        "audio_url": "audio/word_audio/96.m4a",
+        "correct_answer": "Nghĩa học nói với bố",
+        "option1": "Nghĩa học nói với mẹ",
+        "option2": "Nghĩa học nói với anh",
+        "option3": "Nghĩa học nói với chị",
+        "option4": "Nghĩa học nói với bố"
+    },
+    {
+        "id": "a682f5f9-17c1-4bb9-b709-de5cabdfe6cf",
+        "audio_url": "audio/word_audio/33.m4a",
+        "correct_answer": "Chiều",
+        "option1": "Chiều",
+        "option2": "Sáng",
+        "option3": "Trưa",
+        "option4": "Tối"
+    },
+    {
+        "id": "a70ac5c8-5b52-4b8c-a82d-97df348085d5",
+        "audio_url": "audio/word_audio/199.m4a",
+        "correct_answer": "Cây tre",
+        "option1": "Cây tre",
+        "option2": "Cây trúc",
+        "option3": "Cây tầm vông",
+        "option4": "Cây mía"
+    },
+    {
+        "id": "a7ee471f-c7af-4124-ab5c-27ca525f1189",
+        "audio_url": "audio/word_audio/82.m4a",
+        "correct_answer": "Bờ tường",
+        "option1": "Bờ hồ",
+        "option2": "Bờ sông",
+        "option3": "Bờ biển",
+        "option4": "Bờ tường"
+    },
+    {
+        "id": "a8f00cda-cf07-448c-b3a6-6da36063be1b",
+        "audio_url": "audio/word_audio/450.m4a",
+        "correct_answer": "Điện thoại",
+        "option1": "Điện sáng",
+        "option2": "Điện nước",
+        "option3": "Điện thoại",
+        "option4": "Máy giặt"
+    },
+    {
+        "id": "aa439c07-c73d-48cb-8fef-b633db8d71a9",
+        "audio_url": "audio/word_audio/243.m4a",
+        "correct_answer": "Đôi giầy",
+        "option1": "Đôi giầy",
+        "option2": "Đôi đũa",
+        "option3": "Đôi dép",
+        "option4": "Đôi ủng"
+    },
+    {
+        "id": "aa6a4f5f-2e8c-499d-86e2-dd2e064b9c3b",
+        "audio_url": "audio/word_audio/6.m4a",
+        "correct_answer": "Ngày kia",
+        "option1": "Ngày kia",
+        "option2": "Hôm qua",
+        "option3": "Ngày mai",
+        "option4": "Tuần sau"
+    },
+    {
+        "id": "ab87e891-8351-477e-893c-e662ae97528c",
+        "audio_url": "audio/word_audio/80.m4a",
+        "correct_answer": "Sáng mai",
+        "option1": "Sáng hôm qua",
+        "option2": "Chiều mai",
+        "option3": "Tối mai",
+        "option4": "Sáng mai"
+    },
+    {
+        "id": "abf11dcf-77f2-4af9-b9ff-b93eb04159d2",
+        "audio_url": "audio/word_audio/163.m4a",
+        "correct_answer": "Rau mùng tơi",
+        "option1": "Rau mùng tơi",
+        "option2": "Rau khoai lang",
+        "option3": "Rau cần tây",
+        "option4": "cây đu dủ"
+    },
+    {
+        "id": "ac323c35-474a-476b-8616-68fa30b087e1",
+        "audio_url": "audio/word_audio/28.m4a",
+        "correct_answer": "Trưa nay trời nắng",
+        "option1": "Trưa nay trời nắng",
+        "option2": "Trưa nay trời mưa",
+        "option3": "Sáng nay trời nắng",
+        "option4": "Chiều nay trời nắng"
+    },
+    {
+        "id": "ac787564-a367-4964-8e84-72a7a000495e",
+        "audio_url": "audio/word_audio/630.m4a",
+        "correct_answer": "Đêm trăng",
+        "option1": "Mặt trăng",
+        "option2": "Mặt trời",
+        "option3": "Ánh trăng",
+        "option4": "Đêm trăng"
+    },
+    {
+        "id": "acbed142-bc22-41da-a1ad-28858c59689a",
+        "audio_url": "audio/word_audio/437.m4a",
+        "correct_answer": "Trần nhà",
+        "option1": "Sàn nhà",
+        "option2": "Ngôi nhà",
+        "option3": "Trần nhà",
+        "option4": "Trần đời"
+    },
+    {
+        "id": "b0e2c42e-c7a5-4151-bb75-36aacc3817a9",
+        "audio_url": "audio/word_audio/626.m4a",
+        "correct_answer": "Rừng cây",
+        "option1": "Cánh đồng",
+        "option2": "Cánh rừng",
+        "option3": "Rừng cây",
+        "option4": "Cảnh đồng"
+    },
+    {
+        "id": "b1d58f3f-963e-4f54-877b-910a747dbf74",
+        "audio_url": "audio/word_audio/84.m4a",
+        "correct_answer": "Đôi mắt",
+        "option1": "Đôi mắt",
+        "option2": "Đôi tất",
+        "option3": "Đôi tay",
+        "option4": "Đôi chân"
+    },
+    {
+        "id": "b244b4ae-06a6-4978-b524-e746d15c8aea",
+        "audio_url": "audio/word_audio/615.m4a",
+        "correct_answer": "Móc khóa",
+        "option1": "Móc áo",
+        "option2": "Mắc áo",
+        "option3": "Móc khóa",
+        "option4": "Móc treo"
+    },
+    {
+        "id": "b2a17b6d-7b0a-43c9-99c8-ee6ff86fc118",
+        "audio_url": "audio/word_audio/34.m4a",
+        "correct_answer": "Cánh đồng lúa",
+        "option1": "Cánh đồng lúa",
+        "option2": "Cánh đồng hoa",
+        "option3": "Cánh đồng cỏ",
+        "option4": "Cánh đồng ngô"
+    },
+    {
+        "id": "b35ced82-8857-4e9e-ab24-93761c24e739",
+        "audio_url": "audio/word_audio/256.m4a",
+        "correct_answer": "Cánh cửa",
+        "option1": "Cánh cửa",
+        "option2": "Cửa chính",
+        "option3": "Cửa sổ",
+        "option4": "Cửa sau"
+    },
+    {
+        "id": "b3d94901-b9f4-458e-b650-e8ef508d393b",
+        "audio_url": "audio/word_audio/138.m4a",
+        "correct_answer": "Động đất",
+        "option1": "Động đất",
+        "option2": "Địa chấn",
+        "option3": "Sạt lở",
+        "option4": "Động đậy"
+    },
+    {
+        "id": "b51ed067-3ffe-4da6-be0e-1ef3a6ad9b3f",
+        "audio_url": "audio/word_audio/112.m4a",
+        "correct_answer": "Cục phấn",
+        "option1": "Cục phấn",
+        "option2": "Cục tẩy",
+        "option3": "Cái bút",
+        "option4": "Cái bảng"
+    },
+    {
+        "id": "b532ea1f-2ec5-4182-92b4-63bd2f1e6285",
+        "audio_url": "audio/word_audio/189.m4a",
+        "correct_answer": "Ngày mai trời sáng",
+        "option1": "Ngày mai trời sáng",
+        "option2": "Ngày Mai trời mưa",
+        "option3": "Ngày qua trời sàng",
+        "option4": "Ngày kia trời sang"
+    },
+    {
+        "id": "b649158a-59d9-4d80-a568-669e02f6fdfc",
+        "audio_url": "audio/word_audio/108.m4a",
+        "correct_answer": "Con hổ ở trong rừng",
+        "option1": "Con hổ ở trong rừng",
+        "option2": "Con sư tử ở trong rừng",
+        "option3": "Con hổ ở vườn thú",
+        "option4": "Con voi ở trong ừng"
+    },
+    {
+        "id": "b77b1a5e-9c2a-43bf-a381-57b2660c8150",
+        "audio_url": "audio/word_audio/634.m4a",
+        "correct_answer": "Con nghé",
+        "option1": "Con Trâu",
+        "option2": "Con nghé",
+        "option3": "Con Bò",
+        "option4": "Con Trai"
+    },
+    {
+        "id": "b8ad6ecf-19f6-46b1-acc1-4b1223a4b64b",
+        "audio_url": "audio/word_audio/609.m4a",
+        "correct_answer": "Bóng Hồng",
+        "option1": "Bóng điện",
+        "option2": "Bóng đèn",
+        "option3": "Bóng Hồng",
+        "option4": "Bông nước"
+    },
+    {
+        "id": "b96629e7-7501-4829-b8d8-9ba2ac502916",
+        "audio_url": "audio/word_audio/95.m4a",
+        "correct_answer": "Tàu hỏa",
+        "option1": "Xe lửa",
+        "option2": "Tàu thủy",
+        "option3": "Máy bay",
+        "option4": "Tàu hỏa"
+    },
+    {
+        "id": "b9ba2d99-2136-4538-b5d9-16b17f21857c",
+        "audio_url": "audio/word_audio/104.m4a",
+        "correct_answer": "Cái nón",
+        "option1": "Cái nón",
+        "option2": "Cái mũ",
+        "option3": "Cái áo",
+        "option4": "Cái khăn"
+    },
+    {
+        "id": "b9e73f0b-2e23-4bfa-888d-bd3a4543c175",
+        "audio_url": "audio/word_audio/198.m4a",
+        "correct_answer": "Con vịt bầu",
+        "option1": "Con vịt bầu",
+        "option2": "Con vịt trời",
+        "option3": "Con vịt con",
+        "option4": "Con vịt đực"
+    },
+    {
+        "id": "b9eed76c-b685-43d7-9829-73d73a3bb2a0",
+        "audio_url": "audio/word_audio/149.m4a",
+        "correct_answer": "Người đi bộ",
+        "option1": "Người đi bộ",
+        "option2": "Người đi dạo",
+        "option3": "Người đi xe",
+        "option4": "Người đi nhanh"
+    },
+    {
+        "id": "baa4266d-21f5-4806-96ec-426787363435",
+        "audio_url": "audio/word_audio/54.m4a",
+        "correct_answer": "Tủ lạnh",
+        "option1": "Máy giặt",
+        "option2": "Lò vi sóng",
+        "option3": "Tủ lạnh",
+        "option4": "Bếp ga"
+    },
+    {
+        "id": "baca569d-bbae-4e07-9198-3ed17a7ee908",
+        "audio_url": "audio/word_audio/412.m4a",
+        "correct_answer": "Cây chuối",
+        "option1": "Cây dừa",
+        "option2": "Cây xoài",
+        "option3": "Cây chuối",
+        "option4": "Cây mít"
+    },
+    {
+        "id": "bbe9ed25-4d2d-4ff8-b44a-8e6d8c627ab6",
+        "audio_url": "audio/word_audio/206.m4a",
+        "correct_answer": "Nhà cao tầng",
+        "option1": "Nhà cao tầng",
+        "option2": "Nhà thấp tầng",
+        "option3": "Nhà ống",
+        "option4": "Nhà gỗ"
+    },
+    {
+        "id": "bde542d1-07d2-421f-86af-cc7274f7a263",
+        "audio_url": "audio/word_audio/161.m4a",
+        "correct_answer": "Ngày tết",
+        "option1": "Ngày tết",
+        "option2": "Ngày lễ",
+        "option3": "Ngày hội",
+        "option4": "Tết âm lịch"
+    },
+    {
+        "id": "bde5a500-ccac-4d07-9d9b-f52307a78817",
+        "audio_url": "audio/word_audio/211.m4a",
+        "correct_answer": "Bức tranh",
+        "option1": "Bức tranh",
+        "option2": "Bức tường",
+        "option3": "Bức hình",
+        "option4": "Bức vẽ"
+    },
+    {
+        "id": "bf3bf492-d4d7-4e5b-8f4b-39f098f3bde2",
+        "audio_url": "audio/word_audio/606.m4a",
+        "correct_answer": "Rau cần",
+        "option1": "rau cải",
+        "option2": "Rau cần",
+        "option3": "cải ngọt",
+        "option4": "Câu cá"
+    },
+    {
+        "id": "bfa9e374-27dc-4523-871a-5b0793bfc403",
+        "audio_url": "audio/word_audio/43.m4a",
+        "correct_answer": "buồn cười",
+        "option1": "buồn rầu",
+        "option2": "buồn cười",
+        "option3": "vui vẻ",
+        "option4": "hài hước"
+    },
+    {
+        "id": "c1d9ef87-1476-4197-882d-b2a71d6a8c9d",
+        "audio_url": "audio/word_audio/160.m4a",
+        "correct_answer": "Học Tiếng Việt",
+        "option1": "Học Tiếng Việt",
+        "option2": "Học tiếng anh",
+        "option3": "Học nói chuyện",
+        "option4": "Học nói tiếng Việt"
+    },
+    {
+        "id": "c1e5eb9e-a549-43bc-836c-c7e46603ca2e",
+        "audio_url": "audio/word_audio/94.m4a",
+        "correct_answer": "Con chó đốm",
+        "option1": "Con chó trắng",
+        "option2": "Con chó đen",
+        "option3": "Con chó vàng",
+        "option4": "Con chó đốm"
+    },
+    {
+        "id": "c21db7ac-6ca3-4afe-a9e3-dab1346f6ebb",
+        "audio_url": "audio/word_audio/608.m4a",
+        "correct_answer": "Ngày mai!",
+        "option1": "Sáng mai!",
+        "option2": "Ngày mai!",
+        "option3": "Sáng Nay!",
+        "option4": "Tối mai!"
+    },
+    {
+        "id": "c2859b61-9dd4-4f90-94f4-3922d8d03d81",
+        "audio_url": "audio/word_audio/223.m4a",
+        "correct_answer": "Dây phơi",
+        "option1": "Dây phơi",
+        "option2": "Dây treo",
+        "option3": "Dây lưng",
+        "option4": "Dây buộc"
+    },
+    {
+        "id": "c45006b9-3669-4674-9a22-a29fc38a9bb0",
+        "audio_url": "audio/word_audio/459.m4a",
+        "correct_answer": "Đi chơi",
+        "option1": "Đi học",
+        "option2": "Đi làm",
+        "option3": "Đi chơi",
+        "option4": "Đi ngủ"
+    },
+    {
+        "id": "c7c2e7c2-b62a-4651-85fa-eab0f4936f3a",
+        "audio_url": "audio/word_audio/602.m4a",
+        "correct_answer": "Đi học",
+        "option1": "Đi chợ",
+        "option2": "Đi chơi",
+        "option3": "Đi học",
+        "option4": "đi bơi"
+    },
+    {
+        "id": "c9a79076-7f9b-4b8c-83e5-dcc51d8b0d96",
+        "audio_url": "audio/word_audio/84.m4a",
+        "correct_answer": "Đôi mắt",
+        "option1": "Đôi tai",
+        "option2": "Đôi chân",
+        "option3": "Đôi tay",
+        "option4": "Đôi mắt"
+    },
+    {
+        "id": "c9e446ff-7e92-466d-9698-08d72740c055",
+        "audio_url": "audio/word_audio/40.m4a",
+        "correct_answer": "Chiều nay",
+        "option1": "Chiều nay",
+        "option2": "Sáng nay",
+        "option3": "Tối nay",
+        "option4": "Chiều mai"
+    },
+    {
+        "id": "ca736e54-b33b-4df7-aaa7-6382bf1b4fa4",
+        "audio_url": "audio/word_audio/46.m4a",
+        "correct_answer": "Quạt trần",
+        "option1": "Quạt đứng",
+        "option2": "Đèn trần",
+        "option3": "Quạt trần",
+        "option4": "Máy lạnh"
+    },
+    {
+        "id": "cb1c4099-c9d9-4bd3-b246-7bb81e9191d9",
+        "audio_url": "audio/word_audio/449.m4a",
+        "correct_answer": "Đôi dép",
+        "option1": "Đôi giày",
+        "option2": "Đôi vớ",
+        "option3": "Đôi dép",
+        "option4": "Đôi ủng"
+    },
+    {
+        "id": "cbc854af-8486-4f40-a476-a423df2c2b51",
+        "audio_url": "audio/word_audio/179.m4a",
+        "correct_answer": "Vợt cầu lông",
+        "option1": "Vợt cầu lông",
+        "option2": "Vợt Bóng bàn",
+        "option3": "Vợt Bắt muỗi",
+        "option4": "Vợt Tennis"
+    },
+    {
+        "id": "cbf8cb60-6048-41a4-ab84-bb21b3c80dbd",
+        "audio_url": "audio/word_audio/191.m4a",
+        "correct_answer": "Em gái nhí nhảnh",
+        "option1": "Em gái nhí nhảnh",
+        "option2": "Em gái xinh đẹp",
+        "option3": "Em gái đi chơi",
+        "option4": "Em gái hay cười"
+    },
+    {
+        "id": "cc6a438b-855e-468b-b0f6-895be3826dea",
+        "audio_url": "audio/word_audio/118.m4a",
+        "correct_answer": "Quần đùi",
+        "option1": "Quần đùi",
+        "option2": "Quần dài",
+        "option3": "Cái đùi",
+        "option4": "Váy ngắn"
+    },
+    {
+        "id": "cd4f2d75-2c42-4290-9282-35fbcfeaf054",
+        "audio_url": "audio/word_audio/74.m4a",
+        "correct_answer": "Mặt trời",
+        "option1": "Mặt trăng",
+        "option2": "Mặt trơ",
+        "option3": "Mát trời",
+        "option4": "Mặt trời"
+    },
+    {
+        "id": "cfb76ee7-3d85-4a68-819e-e0761f42d01c",
+        "audio_url": "audio/word_audio/251.m4a",
+        "correct_answer": "Công viên thống nhất",
+        "option1": "Công viên thống nhất",
+        "option2": "Công viên Hòa Bình",
+        "option3": "Công viên yên sở",
+        "option4": "Công viên Lịch sử"
+    },
+    {
+        "id": "d0182ea6-d477-4dab-b4d3-726ad31befb2",
+        "audio_url": "audio/word_audio/180.m4a",
+        "correct_answer": "Cái kéo",
+        "option1": "Cái kéo",
+        "option2": "Cái kẹo",
+        "option3": "Cái thớt",
+        "option4": "Cái kèo"
+    },
+    {
+        "id": "d03e37dc-f4df-4ea9-a8a1-fffa5175d9b3",
+        "audio_url": "audio/word_audio/625.m4a",
+        "correct_answer": "Áo ba sọc",
+        "option1": "Áo ba tầng",
+        "option2": "Áo ba ngăn",
+        "option3": "Áo ba sọc",
+        "option4": "Áo ba lỗ"
+    },
+    {
+        "id": "d05d7dac-8023-467b-a660-53a6b710bc99",
+        "audio_url": "audio/word_audio/91.m4a",
+        "correct_answer": "Con cóc là cậu ông trời",
+        "option1": "Con cóc là cậu ông mặt trời",
+        "option2": "Con cóc là cậu ông trời ơi",
+        "option3": "Con cóc là cậu ông trăng",
+        "option4": "Con cóc là cậu ông trời"
+    },
+    {
+        "id": "d5336ebd-3af9-4886-8e19-b6a8ca5bf1a0",
+        "audio_url": "audio/word_audio/90.m4a",
+        "correct_answer": "Bó rau muống",
+        "option1": "Bó rau má",
+        "option2": "Bó rau ngót",
+        "option3": "Bó rau cần",
+        "option4": "Bó rau muống"
+    },
+    {
+        "id": "d5812b05-b609-40cb-b094-ccee202d996b",
+        "audio_url": "audio/word_audio/18.m4a",
+        "correct_answer": "Trời hôm nay mát",
+        "option1": "Trời hôm nay mát",
+        "option2": "Trời hôm nay nóng",
+        "option3": "Trời hôm qua mát",
+        "option4": "Trời hôm nay tối"
+    },
+    {
+        "id": "dab95661-6ee7-40fc-9c9f-bec764b6f992",
+        "audio_url": "audio/word_audio/168.m4a",
+        "correct_answer": "Khóc nhè",
+        "option1": "Khóc nhè",
+        "option2": "Khóc nhiều",
+        "option3": "Khóc nhẹ",
+        "option4": "Khóc nhỏ"
+    },
+    {
+        "id": "db134d08-6402-48cd-8d78-5d09e4a67607",
+        "audio_url": "audio/word_audio/410.m4a",
+        "correct_answer": "Xe buýt",
+        "option1": "Xe đạp",
+        "option2": "Xe tải",
+        "option3": "Xe buýt",
+        "option4": "Xe máy"
+    },
+    {
+        "id": "db53f3ca-f72f-4d07-ae98-3febdfd4324f",
+        "audio_url": "audio/word_audio/93.m4a",
+        "correct_answer": "Lũ trẻ con",
+        "option1": "Lũ học sinh",
+        "option2": "Lũ bạn bè",
+        "option3": "Lũ người lớn",
+        "option4": "Lũ trẻ con"
+    },
+    {
+        "id": "dc1a9f2b-f02f-4c0b-b15c-74cc54d5fa6e",
+        "audio_url": "audio/word_audio/134.m4a",
+        "correct_answer": "Nằm ngủ",
+        "option1": "Nằm nghỉ",
+        "option2": "Nằm ngủ",
+        "option3": "Ngồi ngủ",
+        "option4": "Nằm mơ"
+    },
+    {
+        "id": "dd4c9693-8190-4916-a85d-ccb97c1fcdf5",
+        "audio_url": "audio/word_audio/607.m4a",
+        "correct_answer": "Tối",
+        "option1": "Trưa",
+        "option2": "Sáng",
+        "option3": "Tối",
+        "option4": "Chiều"
+    },
+    {
+        "id": "dd99b7c9-99a5-4ba2-ab86-9b0102344719",
+        "audio_url": "audio/word_audio/27.m4a",
+        "correct_answer": "Tối nay",
+        "option1": "Tối nay",
+        "option2": "Sáng nay",
+        "option3": "Chiều nay",
+        "option4": "Tối mai"
+    },
+    {
+        "id": "dddfc9d7-b36b-4991-8976-9bdcc7ca4ca0",
+        "audio_url": "audio/word_audio/622.m4a",
+        "correct_answer": "Cái Nơm",
+        "option1": "Cái Bơm",
+        "option2": "Cái Bờm",
+        "option3": "Cây bông",
+        "option4": "Cái Nơm"
+    },
+    {
+        "id": "df1053cb-abdd-4e30-a0d2-aac9cb8e617a",
+        "audio_url": "audio/word_audio/9.m4a",
+        "correct_answer": "Trời nóng",
+        "option1": "Trời nóng",
+        "option2": "Trời mưa",
+        "option3": "Trời lạnh",
+        "option4": "Trời tối"
+    },
+    {
+        "id": "df9b13c4-d95a-4387-abd5-dc4f287a4ab0",
+        "audio_url": "audio/word_audio/8.m4a",
+        "correct_answer": "Đại bàng bay trên trời",
+        "option1": "Đại bàng bay trên trời",
+        "option2": "Chim sẻ nhảy trên cành",
+        "option3": "Con cá bơi dưới nước",
+        "option4": "Con mèo ngủ trên ghế"
+    },
+    {
+        "id": "e042a452-fe90-49f7-b6cd-45d662ee8014",
+        "audio_url": "audio/word_audio/30.m4a",
+        "correct_answer": "Cây cỏ may",
+        "option1": "Cây cỏ may",
+        "option2": "Cây cỏ dại",
+        "option3": "Cây cỏ xanh",
+        "option4": "Cây cỏ lau"
+    },
+    {
+        "id": "e1c9d729-b726-4744-969d-31a6f4fed9a5",
+        "audio_url": "audio/word_audio/56.m4a",
+        "correct_answer": "Bãi Biển",
+        "option1": "Sông lớn",
+        "option2": "Hồ nước",
+        "option3": "Bãi Biển",
+        "option4": "Bãi cỏ"
+    },
+    {
+        "id": "e22b064e-7fdb-4fca-8511-67975a658108",
+        "audio_url": "audio/word_audio/193.m4a",
+        "correct_answer": "Ngủ nướng",
+        "option1": "Ngủ nướng",
+        "option2": "Ngủ gật",
+        "option3": "khoai ướng",
+        "option4": "Nướng khoai"
+    },
+    {
+        "id": "e31f21d6-0bbf-4bc2-83d6-b50d2170cb1a",
+        "audio_url": "audio/word_audio/614.m4a",
+        "correct_answer": "Cái mũ",
+        "option1": "Cái khăn",
+        "option2": "Cái quần",
+        "option3": "Cái áo",
+        "option4": "Cái mũ"
+    },
+    {
+        "id": "e7dbd0b4-9038-4a27-9e39-b0f5e95b622c",
+        "audio_url": "audio/word_audio/624.m4a",
+        "correct_answer": "Cái lược",
+        "option1": "Cái giường",
+        "option2": "Cái gương",
+        "option3": "Cái lược",
+        "option4": "Cái võng"
+    },
+    {
+        "id": "e8924916-d0e9-4f16-93dc-2f6f6b31ffc2",
+        "audio_url": "audio/word_audio/99.m4a",
+        "correct_answer": "Chị chi đang ở bên mỹ",
+        "option1": "Chị chi đang ở bên nhật",
+        "option2": "Chị chi đang ở bên anh",
+        "option3": "Chị chi đang ở bên hàn",
+        "option4": "Chị chi đang ở bên mỹ"
+    },
+    {
+        "id": "e97f0283-4ab5-4380-9409-2eed70dd90ca",
+        "audio_url": "audio/word_audio/130.m4a",
+        "correct_answer": "Cái nồi",
+        "option1": "Cái nồi",
+        "option2": "Cái chảo",
+        "option3": "Cái nắp",
+        "option4": "Cái tô"
+    },
+    {
+        "id": "eac5cb14-018f-4f63-87b5-6479fcf48c2a",
+        "audio_url": "audio/word_audio/115.m4a",
+        "correct_answer": "Cây đu đủ",
+        "option1": "Cây đu đủ",
+        "option2": "Cây xu hào",
+        "option3": "Cây cà rốt",
+        "option4": "Cây rau cải"
+    },
+    {
+        "id": "eb881ec2-2301-4da3-b0c3-041aa580d626",
+        "audio_url": "audio/word_audio/228.m4a",
+        "correct_answer": "Đi thăm bạn",
+        "option1": "Đi thăm bạn",
+        "option2": "Đi với bạn",
+        "option3": "Ghé thăm bạn",
+        "option4": "Gặp bạn bè"
+    },
+    {
+        "id": "ec13642b-7615-4e71-ab50-d863c6ed2263",
+        "audio_url": "audio/word_audio/230.m4a",
+        "correct_answer": "Mọc răng",
+        "option1": "Mọc răng",
+        "option2": "Rụng răng",
+        "option3": "Răng mọc",
+        "option4": "Có răng"
+    },
+    {
+        "id": "ecb795ed-6d47-4e30-887f-cb948826882d",
+        "audio_url": "audio/word_audio/481.m4a",
+        "correct_answer": "Nghỉ hè",
+        "option1": "Nghỉ lễ",
+        "option2": "Nghỉ học",
+        "option3": "Nghỉ hè",
+        "option4": "Nghỉ Tết"
+    },
+    {
+        "id": "ed8ae6a2-690d-4d42-8500-66b291e88bb4",
+        "audio_url": "audio/word_audio/458.m4a",
+        "correct_answer": "Nồi cơm điện",
+        "option1": "Lò vi sóng",
+        "option2": "Nồi cơm đầy",
+        "option3": "Nồi cơm điện",
+        "option4": "Nồi áp suất"
+    },
+    {
+        "id": "eddd5178-4b86-4557-8181-5737f82f207a",
+        "audio_url": "audio/word_audio/407.m4a",
+        "correct_answer": "Cái bếp",
+        "option1": "Cái nồi",
+        "option2": "Cái bát",
+        "option3": "Cái bếp",
+        "option4": "Cái thớt"
+    },
+    {
+        "id": "edde1885-9b9d-4c78-8932-532db5cb08e1",
+        "audio_url": "audio/word_audio/107.m4a",
+        "correct_answer": "Chị gái hiền lành",
+        "option1": "Chị gái hiền lành",
+        "option2": "Em gái hiền lành",
+        "option3": "Chị gái học giỏi",
+        "option4": "Cô giáo hiền lành"
+    },
+    {
+        "id": "ee7954a1-193d-4129-8c0d-11757eda5279",
+        "audio_url": "audio/word_audio/121.m4a",
+        "correct_answer": "Ngày tết",
+        "option1": "Ngày tết",
+        "option2": "Lễ hội",
+        "option3": "Tết nguyên đán",
+        "option4": "Ngày mùng 1"
+    },
+    {
+        "id": "ee7bdc08-c9c3-4ef9-bc96-79b9773d0ab3",
+        "audio_url": "audio/word_audio/139.m4a",
+        "correct_answer": "Lễ hội",
+        "option1": "Hội làng",
+        "option2": "Kỷ niệm",
+        "option3": "Lễ Phật",
+        "option4": "Lễ hội"
+    },
+    {
+        "id": "ee8e55a6-dce6-421e-b904-cbe69aa0efa2",
+        "audio_url": "audio/word_audio/617.m4a",
+        "correct_answer": "Cửa sổ",
+        "option1": "Cánh cửa",
+        "option2": "Cửa sổ",
+        "option3": "Bức tường",
+        "option4": "Khung cửa"
+    },
+    {
+        "id": "ee8ea547-381f-444e-ae6a-451e71a3753e",
+        "audio_url": "audio/word_audio/85.m4a",
+        "correct_answer": "Chơi bóng bàn",
+        "option1": "Chơi bóng đá",
+        "option2": "Chơi cầu lông",
+        "option3": "Chơi bóng rổ",
+        "option4": "Chơi bóng bàn"
+    },
+    {
+        "id": "eed3c85e-28f0-4322-8f65-622dd7076b6c",
+        "audio_url": "audio/word_audio/205.m4a",
+        "correct_answer": "Cánh đồng lúa",
+        "option1": "Cánh đồng lúa",
+        "option2": "Cánh đồng ngô",
+        "option3": "Cánh đồng hoa",
+        "option4": "Cánh đồng cỏ"
+    },
+    {
+        "id": "f3c9b21c-63ed-4d65-aced-efa55135dcd9",
+        "audio_url": "audio/word_audio/214.m4a",
+        "correct_answer": "Con gà trống",
+        "option1": "Con gà trống",
+        "option2": "Con gà mái",
+        "option3": "Con gà con",
+        "option4": "Con gà nòi"
+    },
+    {
+        "id": "f3d25cfe-f757-4aa3-8df0-71d0f9f29280",
+        "audio_url": "audio/word_audio/173.m4a",
+        "correct_answer": "Cái cốc",
+        "option1": "Cái cốc",
+        "option2": "Cái cọc",
+        "option3": "Cái cóc",
+        "option4": "Cái cọ"
+    },
+    {
+        "id": "f535726e-5da1-4ffb-9309-18169c9871ed",
+        "audio_url": "audio/word_audio/159.m4a",
+        "correct_answer": "Ăn quà vặt",
+        "option1": "Ăn quà vặt",
+        "option2": "Ăn bánh kẹo",
+        "option3": "Ăn vặt nhẹ",
+        "option4": "Ăn quà chiều"
+    },
+    {
+        "id": "f5659148-306f-4272-aac4-469755b36294",
+        "audio_url": "audio/word_audio/165.m4a",
+        "correct_answer": "Bờ tường",
+        "option1": "Bờ tường",
+        "option2": "Bức tường",
+        "option3": "Vách tường",
+        "option4": "Tường nhà"
+    },
+    {
+        "id": "f56795bd-bb5f-498f-bd92-aa01e95dabb7",
+        "audio_url": "audio/word_audio/252.m4a",
+        "correct_answer": "Củ hành",
+        "option1": "Củ hành",
+        "option2": "Hành tây",
+        "option3": "Củ tỏi",
+        "option4": "Hành tím"
+    },
+    {
+        "id": "f61aa821-cd85-4e38-ac19-bd05236089e1",
+        "audio_url": "audio/word_audio/124.m4a",
+        "correct_answer": "Hoa sen",
+        "option1": "Hoa sen",
+        "option2": "Hoa súng",
+        "option3": "Quả sung",
+        "option4": "Hoa mai"
+    },
+    {
+        "id": "f6dbb3da-9139-4870-916f-1ef150e365e7",
+        "audio_url": "audio/word_audio/169.m4a",
+        "correct_answer": "Ngôi sao",
+        "option1": "Ngôi sao",
+        "option2": "Ngôi nhà",
+        "option3": "Ông sao",
+        "option4": "Sao sáng"
+    },
+    {
+        "id": "f7cab086-49eb-4abe-8df9-076358661aab",
+        "audio_url": "audio/word_audio/101.m4a",
+        "correct_answer": "Cái thước",
+        "option1": "Cái thuyết",
+        "option2": "Cái thước kẻ",
+        "option3": "Cái mực",
+        "option4": "Cái thước"
+    },
+    {
+        "id": "f9efc86a-d069-484f-a620-d13d475b317c",
+        "audio_url": "audio/word_audio/195.m4a",
+        "correct_answer": "Uống nước",
+        "option1": "Uống nước",
+        "option2": "Uống chè",
+        "option3": "Uống rượu",
+        "option4": "Ăn uống"
+    },
+    {
+        "id": "f9fd4c85-c2ef-4083-9761-b5435174f96a",
+        "audio_url": "audio/word_audio/65.m4a",
+        "correct_answer": "Tòa nhà N7",
+        "option1": "Tòa nhà M7",
+        "option2": "Tòa nhà N6",
+        "option3": "Tòa nhà N8",
+        "option4": "Tòa nhà N7"
+    },
+    {
+        "id": "faee58ff-0d06-4a79-b6a5-1624022a0d76",
+        "audio_url": "audio/word_audio/89.m4a",
+        "correct_answer": "Lê Ngọc Hiểu",
+        "option1": "Lê Ngọc Hậu",
+        "option2": "Lê Ngọc Hiền",
+        "option3": "Lê Ngọc Hưng",
+        "option4": "Lê Ngọc Hiểu"
+    },
+    {
+        "id": "fba2e280-420a-4fca-9902-0ffb1b97615e",
+        "audio_url": "audio/word_audio/22.m4a",
+        "correct_answer": "Chiều hôm qua",
+        "option1": "Chiều hôm qua",
+        "option2": "Chiều hôm nay",
+        "option3": "Chiều mai",
+        "option4": "Sáng hôm qua"
+    },
+    {
+        "id": "fbea4325-1cbd-4e45-8d91-e3f63a0cd9d2",
+        "audio_url": "audio/word_audio/125.m4a",
+        "correct_answer": "Cái áo khoác",
+        "option1": "Cái áo khoác",
+        "option2": "Cái áo gió",
+        "option3": "Cái bao tải",
+        "option4": "Cái áo mưa"
+    },
+    {
+        "id": "fc8dfa80-2e8d-4510-9a58-b70abb006a97",
+        "audio_url": "audio/word_audio/158.m4a",
+        "correct_answer": "Cái kính",
+        "option1": "Cái kính",
+        "option2": "Kính mắt",
+        "option3": "Kính lúp",
+        "option4": "Kính râm"
+    },
+    {
+        "id": "fe540c24-4f69-4e41-8a3b-995c37f3ccad",
+        "audio_url": "audio/word_audio/86.m4a",
+        "correct_answer": "Tủ quần áo",
+        "option1": "Tủ lạnh",
+        "option2": "Tủ sách",
+        "option3": "Tủ giày",
+        "option4": "Tủ quần áo"
+    },
+    {
+        "id": "fe8979a7-c639-40fe-98c9-439b2bd222fb",
+        "audio_url": "audio/word_audio/120.m4a",
+        "correct_answer": "Cục tẩy",
+        "option1": "Cục tẩy",
+        "option2": "Cục phấn",
+        "option3": "Cái bút",
+        "option4": "Quả táo"
+    },
+    {
+        "id": "febbc5ef-b255-48a4-8669-38dadbd37be6",
+        "audio_url": "audio/word_audio/271.m4a",
+        "correct_answer": "Cái ô",
+        "option1": "Cái ô",
+        "option2": "Cái ốp",
+        "option3": "Cây ô",
+        "option4": "Cái áo"
+    },
+    {
+        "id": "ffbfed71-c88b-4929-a2ba-cb3e3813fcb2",
+        "audio_url": "audio/word_audio/461.m4a",
+        "correct_answer": "Con gà trống",
+        "option1": "Con vịt",
+        "option2": "Con gà mái",
+        "option3": "Con gà trống",
+        "option4": "Con ngan"
+    }
+]

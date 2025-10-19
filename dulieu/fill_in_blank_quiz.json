@@ -1,0 +1,932 @@
+[
+    {
+        "id": "0507469d-e631-43ae-9df4-53fa1dea645d",
+        "question_text": "Tôi thường ___ vào buổi sáng.",
+        "correct_answer": "uống nước",
+        "option1": "uống nước",
+        "option2": "uống bia",
+        "option3": "uống trà",
+        "option4": "uống rượu",
+        "audio_url": "audio/fillinblank_audio/fbl9.m4a"
+    },
+    {
+        "id": "059d3c1e-b2cd-42b9-8288-f2801e3dea79",
+        "question_text": "Bữa sáng, ông thường ___ trên bàn ăn, trong khi ___ ngồi cạnh nói chuyện.",
+        "correct_answer": "đọc báo - bà nội",
+        "option1": "đọc báo - bà nội",
+        "option2": "ăn chậm - cháu gái",
+        "option3": "đọc báo  - bà ngoại",
+        "option4": "xem tivi - bác gái",
+        "audio_url": "audio/fillinblank_audio/fbl45.m4a"
+    },
+    {
+        "id": "075a3dce-ce4d-4ae4-a851-0d86b2b03bae",
+        "question_text": "Tôi ___ cho bạn hôm qua.",
+        "correct_answer": "viết thư",
+        "option1": "viết báo",
+        "option2": "gửi thư",
+        "option3": "nhận thư",
+        "option4": "viết thư",
+        "audio_url": "audio/fillinblank_audio/fbl18.m4a"
+    },
+    {
+        "id": "081b7120-4ff7-401e-b125-f0a94bb6a499",
+        "question_text": "Mỗi sáng sớm, ___ dắt chó đi dạo, còn bố tôi thì ___.",
+        "correct_answer": "chị tôi - chuẩn bị đi làm",
+        "option1": "chị tôi - chuẩn bị đi làm",
+        "option2": "anh hai - mở cửa cổng",
+        "option3": "chị tôi - chuẩn bị xe",
+        "option4": "em trai - xách đồ ăn",
+        "audio_url": "audio/fillinblank_audio/fbl59.m4a"
+    },
+    {
+        "id": "0caf0599-ce32-42c6-ac15-5fdcd613880e",
+        "question_text": "Bố dắt ___ trước cổng, em tôi ___ nhìn theo.",
+        "correct_answer": "chiếc xe máy - tò mò",
+        "option1": "cái xe máy - tò mò",
+        "option2": "chiếc xe đạp - chăm chú",
+        "option3": "chiếc xe máy - tò mò",
+        "option4": "chiếc xe máy - chăm chú",
+        "audio_url": "audio/fillinblank_audio/fbl64.m4a"
+    },
+    {
+        "id": "11f44471-3c12-46f9-8753-33f95cbe37ef",
+        "question_text": "Thầy giáo ___ đề bài lên bảng, và ___ phát lại bài mẫu.",
+        "correct_answer": "ghi rõ ràng - chiếu slide hướng dẫn",
+        "option1": "ghi rõ ràng - chiếu slide hướng dẫn",
+        "option2": "viết nắn nót - trình bày miệng",
+        "option3": "soạn câu hỏi - chiếu slide",
+        "option4": "viết nhanh - đọc to",
+        "audio_url": "audio/fillinblank_audio/fbl84.m4a"
+    },
+    {
+        "id": "128d018e-7b14-47ee-b2e6-00bab14b666a",
+        "question_text": "Chúng tôi ___ ở sân trường.",
+        "correct_answer": "đá bóng",
+        "option1": "chơi bóng",
+        "option2": "đá cầu",
+        "option3": "đá bóng",
+        "option4": "tập thể",
+        "audio_url": "audio/fillinblank_audio/fbl40.m4a"
+    },
+    {
+        "id": "13c363ab-95fd-4ded-8701-1a2aeb392be6",
+        "question_text": "Chúng ta nên ___ đúng chỗ.",
+        "correct_answer": "vứt rác",
+        "option1": "vứt rác",
+        "option2": "phân loại",
+        "option3": "thu gom",
+        "option4": "xử lý",
+        "audio_url": "audio/fillinblank_audio/fbl36.m4a"
+    },
+    {
+        "id": "172e7563-8f02-4c2d-b26d-af52700dd03a",
+        "question_text": "Bố ___ cánh cửa sổ, chị tôi ___ rèm lại.",
+        "correct_answer": "mở nhẹ - kéo gọn",
+        "option1": "mở nhẹ - kéo gọn",
+        "option2": "kéo ra - buộc lên",
+        "option3": "lách vào - cuộn tròn",
+        "option4": "mở to - gập xuống",
+        "audio_url": "audio/fillinblank_audio/fbl75.m4a"
+    },
+    {
+        "id": "17359606-3848-4707-aa03-e18211fc2b29",
+        "question_text": "Bố mẹ tôi ___ từ sáng sớm, còn ___ vẫn ngủ say.",
+        "correct_answer": "ra đồng làm việc - các con nhỏ",
+        "option1": "ra đồng làm việc - các con nhỏ",
+        "option2": "đi chợ buổi sáng - em bé út",
+        "option3": "ra đồng làm việc - các con thơ",
+        "option4": "chuẩn bị đồ ăn - anh em tôi",
+        "audio_url": "audio/fillinblank_audio/fbl46.m4a"
+    },
+    {
+        "id": "17418ea6-a2cc-4d4c-8c4e-3d4a4fb235d9",
+        "question_text": "Mọi người thường ___ vào dịp lễ hội.",
+        "correct_answer": "ăn uống",
+        "option1": "thưởng thức",
+        "option2": "ăn uống",
+        "option3": "mua sắm",
+        "option4": "giao lưu",
+        "audio_url": "audio/fillinblank_audio/fbl29.m4a"
+    },
+    {
+        "id": "17fe9358-de1e-4c9d-bf9a-5a1c85042ba1",
+        "question_text": "Bố tôi ___ đi làm từ sáng sớm.",
+        "correct_answer": "lái xe",
+        "option1": "đi xe",
+        "option2": "chạy bộ",
+        "option3": "lái xe",
+        "option4": "đi bộ",
+        "audio_url": "audio/fillinblank_audio/fbl32.m4a"
+    },
+    {
+        "id": "186bc778-9b36-4266-be7d-0dfda879352f",
+        "question_text": "Khi mất điện, cả gia đình ___ trong phòng khách và ___ chuyện trò.",
+        "correct_answer": "ngồi quây quần - cùng nhau",
+        "option1": "ngồi cạnh nhau - cùng nhau",
+        "option2": "tụ họp lại - thoải mái",
+        "option3": "ngồi quây quần - cùng nhau",
+        "option4": "gần nhau - tâm sự",
+        "audio_url": "audio/fillinblank_audio/fbl52.m4a"
+    },
+    {
+        "id": "1c7bc27c-536a-4d8b-ba9f-c29b733756e0",
+        "question_text": "Cô giáo ___ bài giảng rất dễ hiểu.",
+        "correct_answer": "trình bày",
+        "option1": "trình chiếu",
+        "option2": "giảng bài",
+        "option3": "giải thích",
+        "option4": "trình bày",
+        "audio_url": "audio/fillinblank_audio/fbl12.m4a"
+    },
+    {
+        "id": "2beeaefb-8291-40d7-856c-0b5155170a8d",
+        "question_text": "Các vận động viên ___ chăm chỉ.",
+        "correct_answer": "luyện tập",
+        "option1": "tiếp tục",
+        "option2": "tập luyện",
+        "option3": "rèn luyện",
+        "option4": "luyện tập",
+        "audio_url": "audio/fillinblank_audio/fbl14.m4a"
+    },
+    {
+        "id": "2f8fa2c7-9db6-418d-a230-1e044a993817",
+        "question_text": "Mỗi chiều, mẹ ___ bên cửa sổ, còn cha ___ trên hiên.",
+        "correct_answer": "uống trà nóng - ngồi đọc sách",
+        "option1": "uống trà nóng - ngồi đọc sách",
+        "option2": "ngồi thở - lau giày",
+        "option3": "ngắm trời - nhâm nhi cà phê",
+        "option4": "uống nước - ngồi vắt chân",
+        "audio_url": "audio/fillinblank_audio/fbl70.m4a"
+    },
+    {
+        "id": "3519804f-26b4-497a-ab05-19870ff274bb",
+        "question_text": "Mỗi dịp lễ Tết, cả nhà thường ___ và cùng nhau ___.",
+        "correct_answer": "quây quần bên nhau - gói bánh chưng",
+        "option1": "tụ tập bên nhau - gói bánh chưng",
+        "option2": "về quê sum họp - ăn mừng",
+        "option3": "quây quần bên nhau - gói bánh chưng",
+        "option4": "tụ họp đông đủ - kể chuyện cũ",
+        "audio_url": "audio/fillinblank_audio/fbl54.m4a"
+    },
+    {
+        "id": "3751c3cf-0d14-4265-bd92-ab80931c781c",
+        "question_text": "Tối đến, mẹ ___ màn cửa, cha ___ ngủ.",
+        "correct_answer": "gài lại - tắt đèn",
+        "option1": "gài lại - tắt đèn",
+        "option2": "kéo rèm - bật đèn",
+        "option3": "gài lại - điều chỉnh",
+        "option4": "mở ra - chỉnh độ sáng",
+        "audio_url": "audio/fillinblank_audio/fbl80.m4a"
+    },
+    {
+        "id": "37610373-eacf-4d7f-bcaa-27b2569ceed5",
+        "question_text": "Trước khi tan lớp, ___ thu dụng cụ học tập, và ___ dọn bàn ghế.",
+        "correct_answer": "các bạn trong lớp - đội vệ sinh",
+        "option1": "các bạn trong lớp - đội vệ sinh",
+        "option2": "một nhóm bạn - tổ trực nhật",
+        "option3": "người nhắc nhở - người lau dọn",
+        "option4": "bạn gọn gàng - bạn phụ giúp",
+        "audio_url": "audio/fillinblank_audio/fbl95.m4a"
+    },
+    {
+        "id": "3e63a53a-a153-46f9-bb13-c0470d0e6ad9",
+        "question_text": "Các em nhỏ ___ bài hát vui vẻ.",
+        "correct_answer": "hát vang",
+        "option1": "hét vang",
+        "option2": "hát ru",
+        "option3": "hát hay",
+        "option4": "hát vang",
+        "audio_url": "audio/fillinblank_audio/fbl8.m4a"
+    },
+    {
+        "id": "3f88d2e5-bbb7-4aef-90ef-95a92513c136",
+        "question_text": "Hôm qua, ___ kể chuyện cười cho cả lớp, còn ___ ghi lại sự kiện.",
+        "correct_answer": "bạn hoạt bát - bạn chụp ảnh",
+        "option1": "bạn hoạt bát - bạn chụp ảnh",
+        "option2": "người vui tính - người ghi chú",
+        "option3": "cậu hài hước - bạn kỷ yếu",
+        "option4": "bạn giỏi kể chuyện - bạn ghi chép",
+        "audio_url": "audio/fillinblank_audio/fbl92.m4a"
+    },
+    {
+        "id": "414599ff-1c7b-4e18-8de7-a6ebe81ed946",
+        "question_text": "Trước giờ ăn tối,___ chuẩn bị bàn ghế, còn ___ thì dọn món ăn.",
+        "correct_answer": "bố và con - mẹ và chị",
+        "option1": "bố và con - mẹ và chị",
+        "option2": "hai anh em - bà nội",
+        "option3": "bố và con - mẹ và em",
+        "option4": "ông ngoại - các cháu",
+        "audio_url": "audio/fillinblank_audio/fbl49.m4a"
+    },
+    {
+        "id": "456abf1d-edda-401a-b041-2a75c7b9a02e",
+        "question_text": "Mẹ tôi ___ quần áo trong phòng, còn ___ thì đang học bài.",
+        "correct_answer": "dọn dẹp - anh trai",
+        "option1": "dọn dẹp - anh trai",
+        "option2": "ủi đồ - chị gái nhỏ",
+        "option3": "lau dọn - em trai bé",
+        "option4": "giặt giũ - con út",
+        "audio_url": "audio/fillinblank_audio/fbl42.m4a"
+    },
+    {
+        "id": "456eaa36-75dd-4a34-9d0f-85f76aae1b08",
+        "question_text": "Khi lễ trao giải, ___ lên sân khấu phát biểu, còn ___ nhận phần thưởng.",
+        "correct_answer": "bạn xuất sắc - bạn may mắn",
+        "option1": "bạn xuất sắc - bạn may mắn",
+        "option2": "người giỏi - người chăm chỉ",
+        "option3": "học sinh giỏi - bạn học vui",
+        "option4": "người đứng đầu - người đạt giải",
+        "audio_url": "audio/fillinblank_audio/fbl91.m4a"
+    },
+    {
+        "id": "4628a2e0-e734-44f9-87f8-7635aef35adf",
+        "question_text": "Chị ấy đang ___ trong phòng học.",
+        "correct_answer": "đọc báo",
+        "option1": "đọc báo",
+        "option2": "học bài",
+        "option3": "làm bài",
+        "option4": "nghe giảng",
+        "audio_url": "audio/fillinblank_audio/fbl27.m4a"
+    },
+    {
+        "id": "463ff73d-de49-4310-8ec5-dae4ba51b3b6",
+        "question_text": "Tối qua, ___ bị sốt, nên mẹ phải ___ cả đêm.",
+        "correct_answer": "em trai út - thức chăm sóc",
+        "option1": "em gái út - thức chăm sóc",
+        "option2": "bé gái nhỏ - ngủ cạnh bên",
+        "option3": "em trai út - thức chăm sóc",
+        "option4": "cháu trai - lo lắng nhiều",
+        "audio_url": "audio/fillinblank_audio/fbl50.m4a"
+    },
+    {
+        "id": "488be8a5-1a91-4a9c-9c0a-bed62e53afe1",
+        "question_text": "Cả nhà ___ xem phim, ông nội ___ nhắc chuyện xưa.",
+        "correct_answer": "quây quần - chậm rãi",
+        "option1": "quây quần - chậm rãi",
+        "option2": "ngồi lại - nói chuyện",
+        "option3": "ngồi xem - kể lại",
+        "option4": "ngồi gần - lặng im",
+        "audio_url": "audio/fillinblank_audio/fbl73.m4a"
+    },
+    {
+        "id": "4f445eac-9d5a-4f5b-83f7-c53483270b18",
+        "question_text": "Chị gái ___ quần áo cho em bé, bà nội ___ chiếc khăn tay.",
+        "correct_answer": "gấp gọn gàng - thêu tên",
+        "option1": "gấp gọn gàng - thêu tên",
+        "option2": "xếp cẩn thận - may áo",
+        "option3": "gập đồ - khâu viền",
+        "option4": "lau nhẹ - cất giữ",
+        "audio_url": "audio/fillinblank_audio/fbl65.m4a"
+    },
+    {
+        "id": "523b7b01-1c9a-4c3c-b61d-220dcf5446b9",
+        "question_text": "Cô ấy ___ rất ngon.",
+        "correct_answer": "nấu ăn",
+        "option1": "nấu ăn",
+        "option2": "nấu nước",
+        "option3": "nấu bếp",
+        "option4": "nấu nướng",
+        "audio_url": "audio/fillinblank_audio/fbl2.m4a"
+    },
+    {
+        "id": "54e6b4b6-917a-4085-9d27-04f2916bd7a0",
+        "question_text": "Buổi ngoại khóa, các bạn ___ đá bóng, và ___ chơi trò vận động.",
+        "correct_answer": "tham gia nhiệt tình - cùng nhau",
+        "option1": "tham gia nhiệt tình - cùng nhau",
+        "option2": "đá bóng vui vẻ - hoạt động chung",
+        "option3": "ra sân - chơi tập thể",
+        "option4": "vận động nhiệt tình - chơi nhóm",
+        "audio_url": "audio/fillinblank_audio/fbl87.m4a"
+    },
+    {
+        "id": "57cd93f9-5063-4d69-9fb2-3c6f4abc98af",
+        "question_text": "Bạn cần ___ sách giáo khoa để học.",
+        "correct_answer": "mang theo",
+        "option1": "cầm theo",
+        "option2": "cầm lấy",
+        "option3": "lấy sách",
+        "option4": "mang theo",
+        "audio_url": "audio/fillinblank_audio/fbl7.m4a"
+    },
+    {
+        "id": "5fb4e73b-2654-48be-8784-a31734bf1b63",
+        "question_text": "Giờ ra chơi, các bạn ___ dưới sân, còn vài người ___ trong thư viện.",
+        "correct_answer": "nói chuyện vui - ôn bài nhóm",
+        "option1": "nói chuyện vui - ôn bài nhóm",
+        "option2": "chơi đá cầu - đọc sách tranh",
+        "option3": "đùa giỡn - tìm truyện",
+        "option4": "chạy nhảy - tìm sách đọc",
+        "audio_url": "audio/fillinblank_audio/fbl83.m4a"
+    },
+    {
+        "id": "670783bf-55b4-419d-bf32-3248c7508d8c",
+        "question_text": "Khi có bài kiểm tra, ___ làm bài trước, còn ___ kiểm tra lại bài sau giờ học.",
+        "correct_answer": "bạn nhanh nhẹn - bạn cẩn thận",
+        "option1": "bạn nhanh nhẹn - bạn cẩn thận",
+        "option2": "bạn làm nhanh - bạn chép bài",
+        "option3": "người vội vàng - người ôn kỹ",
+        "option4": "người làm xong - người kiểm tra",
+        "audio_url": "audio/fillinblank_audio/fbl94.m4a"
+    },
+    {
+        "id": "69b78ee7-375a-4627-bfb5-46770cfbb3b9",
+        "question_text": "Tôi thích ___ khi làm bài tập.",
+        "correct_answer": "nghe nhạc",
+        "option1": "nghe nhạc",
+        "option2": "uống trà",
+        "option3": "hát theo",
+        "option4": "ngủ trưa",
+        "audio_url": "audio/fillinblank_audio/fbl26.m4a"
+    },
+    {
+        "id": "6c0bdce4-bcbb-4b09-bc9e-11fe6de1f5b2",
+        "question_text": "Tôi phải ___ sau bữa cơm.",
+        "correct_answer": "rửa bát",
+        "option1": "rửa bát",
+        "option2": "lau bàn",
+        "option3": "quét nhà",
+        "option4": "rửa tay",
+        "audio_url": "audio/fillinblank_audio/fbl34.m4a"
+    },
+    {
+        "id": "70367640-c6fb-4921-8e0d-6b49356146f3",
+        "question_text": "Ông tôi ___ trong ghế đá, bố tôi ___ bức thư mới nhận.",
+        "correct_answer": "ngồi đọc báo - mở ra",
+        "option1": "ngồi đọc báo - mở ra",
+        "option2": "tựa lưng - cầm thư",
+        "option3": "nghỉ ngơi - bóc thư",
+        "option4": "đọc sách - mở phong bì",
+        "audio_url": "audio/fillinblank_audio/fbl66.m4a"
+    },
+    {
+        "id": "75cf5d84-c158-476d-8370-e4489aee356a",
+        "question_text": "Trong buổi học nhóm, ___ ghi chú vào vở và ___ đặt câu hỏi thảo luận.",
+        "correct_answer": "bạn giỏi - bạn tò mò",
+        "option1": "bạn giỏi - bạn tò mò",
+        "option2": "người ghi chép - người hỏi bài",
+        "option3": "bạn chăm học - bạn thích tìm hiểu",
+        "option4": "bạn học tốt - bạn suy nghĩ nhiều",
+        "audio_url": "audio/fillinblank_audio/fbl88.m4a"
+    },
+    {
+        "id": "771d6f55-26f4-4c26-83e0-6e53fa6b427b",
+        "question_text": "Mẹ đang ___ trong bếp, còn bà ___ ngoài sân.",
+        "correct_answer": "nấu bữa trưa - phơi quần áo",
+        "option1": "nấu bữa trưa - phơi quần áo",
+        "option2": "xào rau xanh - tưới hoa",
+        "option3": "luộc rau củ - nhặt rau",
+        "option4": "kho cá - ngồi nghỉ",
+        "audio_url": "audio/fillinblank_audio/fbl62.m4a"
+    },
+    {
+        "id": "7950ddbe-c382-4e46-881b-48e299bf1f11",
+        "question_text": "Mỗi sáng, ___ giúp mẹ nấu ăn, con chó ___ trong vườn.",
+        "correct_answer": "em trai nhỏ - quanh quẩn",
+        "option1": "em trai nhỏ - quanh quẩn",
+        "option2": "anh cả lớn - nằm ngủ",
+        "option3": "em gái bé - đùa giỡn",
+        "option4": "cháu nhỏ - ngó nghiêng",
+        "audio_url": "audio/fillinblank_audio/fbl61.m4a"
+    },
+    {
+        "id": "7c55b37f-dcce-42ef-ac1b-e6d5f2245597",
+        "question_text": "Em bé đang ___ ngon lành.",
+        "correct_answer": "bú sữa",
+        "option1": "bú sữa",
+        "option2": "ăn cháo",
+        "option3": "ngủ say",
+        "option4": "uống nước",
+        "audio_url": "audio/fillinblank_audio/fbl37.m4a"
+    },
+    {
+        "id": "832d1d3c-32e2-4e39-9246-c2951b4b7fd7",
+        "question_text": "Anh hai ___ sách trên bàn, còn tôi ___ bài tập.",
+        "correct_answer": "xếp lại - làm xong",
+        "option1": "xếp lại - làm xong",
+        "option2": "đọc nốt - chuẩn bị",
+        "option3": "xếp sách - ghi bài",
+        "option4": "đặt lên - viết tiếp",
+        "audio_url": "audio/fillinblank_audio/fbl68.m4a"
+    },
+    {
+        "id": "8dc920e9-efde-4588-98fd-f4af61d39a8c",
+        "question_text": "Sau khi ăn xong, ___ rửa bát, còn ___ thì lau bàn.",
+        "correct_answer": "anh hai tôi - em út",
+        "option1": "anh ba tôi - em út",
+        "option2": "bố mẹ - cháu nhỏ",
+        "option3": "anh hai tôi - em út",
+        "option4": "ông nội - cháu gái",
+        "audio_url": "audio/fillinblank_audio/fbl53.m4a"
+    },
+    {
+        "id": "8e151579-c177-49f1-8b6c-41fdb9547f99",
+        "question_text": "Trong giờ thực hành, ___ hướng dẫn cách làm, và ___ giám sát tiến độ.",
+        "correct_answer": "giáo viên phụ trách - bạn lớp trưởng",
+        "option1": "giáo viên phụ trách - bạn lớp bạn",
+        "option2": "cô dạy - bạn theo dõi",
+        "option3": "giáo viên phụ trách - bạn lớp trưởng",
+        "option4": "thầy giáo - bạn nhóm trưởng",
+        "audio_url": "audio/fillinblank_audio/fbl93.m4a"
+    },
+    {
+        "id": "8ec46303-c8fb-4b3a-a1b5-f34d7969d22c",
+        "question_text": "Buổi trưa, mẹ đang ___, còn ông thì ___ trong phòng khách.",
+        "correct_answer": "nấu cơm canh - nằm đọc báo",
+        "option1": "nấu cơm canh - nằm đọc báo",
+        "option2": "xào thịt bò - xem truyền hình",
+        "option3": "nấu canh rau - nằm đọc báo",
+        "option4": "chiên trứng - ngủ trưa",
+        "audio_url": "audio/fillinblank_audio/fbl48.m4a"
+    },
+    {
+        "id": "90aaf76f-5a83-420b-9ad6-cc78e9f5241c",
+        "question_text": "Họ đang ___ một dự án lớn.",
+        "correct_answer": "thực hiện",
+        "option1": "thực hiện",
+        "option2": "làm việc",
+        "option3": "tiến hành",
+        "option4": "chuẩn bị",
+        "audio_url": "audio/fillinblank_audio/fbl10.m4a"
+    },
+    {
+        "id": "95d3a6ec-8819-4472-a241-b0f99cffac7a",
+        "question_text": "Tôi ___ lúc 6 giờ sáng mỗi ngày.",
+        "correct_answer": "thức dậy",
+        "option1": "thức dậy",
+        "option2": "ngủ nướng",
+        "option3": "đi bộ",
+        "option4": "ngáp dài",
+        "audio_url": "audio/fillinblank_audio/fbl21.m4a"
+    },
+    {
+        "id": "9b94e508-34c9-4ae3-a5ca-8b37f4939ecb",
+        "question_text": "Buổi tối, cả nhà ___ bên bàn ăn, bố tôi ___ câu chuyện cũ.",
+        "correct_answer": "quây quần - kể lại",
+        "option1": "quây quần - kể lại",
+        "option2": "tụ họp - nhớ lại",
+        "option3": "ngồi gần - kể nhỏ",
+        "option4": "sum vầy - nói chuyện",
+        "audio_url": "audio/fillinblank_audio/fbl63.m4a"
+    },
+    {
+        "id": "9ca83af7-730d-41e6-b329-b73b03479f8b",
+        "question_text": "Sáng nay, cha ___ ấm cho tôi, còn mẹ ___ tất len.",
+        "correct_answer": "mặc áo - xỏ đôi",
+        "option1": "khoác vào - xỏ đôi",
+        "option2": "mặc áo - xỏ đôi",
+        "option3": "mặc áo - chuẩn bị",
+        "option4": "giúp tôi - lấy áo",
+        "audio_url": "audio/fillinblank_audio/fbl78.m4a"
+    },
+    {
+        "id": "a2e91b3d-dfe0-49e5-9d13-499b204d0c9e",
+        "question_text": "Em bé ___ những bước chân đầu tiên.",
+        "correct_answer": "tập đi",
+        "option1": "tập bò",
+        "option2": "bước đi",
+        "option3": "đi bộ",
+        "option4": "tập đi",
+        "audio_url": "audio/fillinblank_audio/fbl15.m4a"
+    },
+    {
+        "id": "a36dd614-e4ca-44c1-b31b-ab3fb78dced2",
+        "question_text": "Tôi ___  mỗi ngày.",
+        "correct_answer": "đến trường",
+        "option1": "đi học",
+        "option2": "điều kiện",
+        "option3": "được rồi",
+        "option4": "đến trường",
+        "audio_url": "audio/fillinblank_audio/fbl1.m4a"
+    },
+    {
+        "id": "a4c4b582-91f0-416c-958f-8eef202986af",
+        "question_text": "Mỗi cuối tuần, bố thường ___, còn mẹ thì ___ trong vườn.",
+        "correct_answer": "lau xe máy - tưới cây cảnh",
+        "option1": "lau xe máy - tưới cây cảnh",
+        "option2": "rửa xe - nhổ cỏ dại",
+        "option3": "lau xe máy - tưới cây hoa",
+        "option4": "dọn đồ - trồng rau xanh",
+        "audio_url": "audio/fillinblank_audio/fbl43.m4a"
+    },
+    {
+        "id": "aa518c53-1184-40d0-8013-5049a450016f",
+        "question_text": "Chúng ta nên ___ sớm để kịp giờ học.",
+        "correct_answer": "lên đường",
+        "option1": "lên đường",
+        "option2": "rời nhà",
+        "option3": "ra khỏi",
+        "option4": "đi sớm",
+        "audio_url": "audio/fillinblank_audio/fbl28.m4a"
+    },
+    {
+        "id": "ab843bb3-7314-428e-ab4f-c642ba754a68",
+        "question_text": "Bố tôi ___ đi làm từ sáng sớm.",
+        "correct_answer": "bắt đầu",
+        "option1": "chuẩn bị",
+        "option2": "đi làm",
+        "option3": "lên đường",
+        "option4": "bắt đầu",
+        "audio_url": "audio/fillinblank_audio/fbl13.m4a"
+    },
+    {
+        "id": "abdeec95-0a30-430d-b0d5-cc664fe3f404",
+        "question_text": "Cuối học kỳ, ___ nộp bài muộn, còn ___ nhận điểm cao nhất.",
+        "correct_answer": "một vài bạn - nhóm bạn kia",
+        "option1": "một vài bạn - nhóm bạn kia",
+        "option2": "một số học sinh - người còn lại",
+        "option3": "các bạn chậm - bạn giỏi nhất",
+        "option4": "vài người - bạn đứng đầu",
+        "audio_url": "audio/fillinblank_audio/fbl89.m4a"
+    },
+    {
+        "id": "add89fbc-ac4e-466f-913a-7b07976166db",
+        "question_text": "Mẹ ___ mâm cơm trưa, em bé ___ trong lòng bà.",
+        "correct_answer": "bày biện - ngủ ngoan",
+        "option1": "bày biện - ngủ ngoan",
+        "option2": "sắp xếp - chơi ngoan",
+        "option3": "dọn dẹp - cười nhẹ",
+        "option4": "trang trí - ngáp ngủ",
+        "audio_url": "audio/fillinblank_audio/fbl67.m4a"
+    },
+    {
+        "id": "ae6e0179-be17-409b-bb83-4fc798a3270e",
+        "question_text": "Tối qua, chúng tôi ___ với nhau.",
+        "correct_answer": "xem phim",
+        "option1": "xem phim",
+        "option2": "ăn uống",
+        "option3": "trò chuyện",
+        "option4": "ngủ sớm",
+        "audio_url": "audio/fillinblank_audio/fbl31.m4a"
+    },
+    {
+        "id": "b144a6fe-ba9b-473b-9f45-7f30607dd304",
+        "question_text": "Chúng tôi ___ cuộc họp lúc 3 giờ chiều.",
+        "correct_answer": "tổ chức",
+        "option1": "tham gia",
+        "option2": "tham dự",
+        "option3": "họp mặt",
+        "option4": "tổ chức",
+        "audio_url": "audio/fillinblank_audio/fbl16.m4a"
+    },
+    {
+        "id": "b45ebdce-d4d5-4bcf-95cb-bafce72b080e",
+        "question_text": "Thầy cô đang ___ đầu giờ học.",
+        "correct_answer": "điểm danh",
+        "option1": "gọi tên",
+        "option2": "điểm danh",
+        "option3": "kiểm tra",
+        "option4": "ra đề",
+        "audio_url": "audio/fillinblank_audio/fbl38.m4a"
+    },
+    {
+        "id": "bd778fa6-3d1e-4f35-b296-20cf29af79b2",
+        "question_text": "Chúng ta ___ phòng sạch sẽ mỗi ngày.",
+        "correct_answer": "dọn dẹp",
+        "option1": "dọn dẹp",
+        "option2": "lau chùi",
+        "option3": "làm sạch",
+        "option4": "dọn dẹp",
+        "audio_url": "audio/fillinblank_audio/fbl11.m4a"
+    },
+    {
+        "id": "bf0a888d-3f1a-48cb-be55-7a770d33e728",
+        "question_text": "Bà ___ chiếc áo len cho cháu, mẹ ___ giỏ đồ bên cạnh.",
+        "correct_answer": "đan chậm rãi - sắp xếp",
+        "option1": "đan chậm rãi - sắp xếp",
+        "option2": "khâu tay áo - xếp vải",
+        "option3": "gấp áo - lấy giày",
+        "option4": "đan áo - đặt túi",
+        "audio_url": "audio/fillinblank_audio/fbl71.m4a"
+    },
+    {
+        "id": "c00dee26-6209-4368-ae02-b3bd95a7d5db",
+        "question_text": "Sau giờ học, tôi ___ sách lên kệ, mẹ ___ ly sữa.",
+        "correct_answer": "đặt cẩn thận - rót đầy",
+        "option1": "đặt cẩn thận - rót đầy",
+        "option2": "xếp lên - mang vào",
+        "option3": "đặt xuống - lấy sữa",
+        "option4": "xếp gọn - bưng ra",
+        "audio_url": "audio/fillinblank_audio/fbl77.m4a"
+    },
+    {
+        "id": "c0d43e58-ddef-4e3b-8d37-620ad46b1e0f",
+        "question_text": "Học sinh cần ___ bài trước khi thi.",
+        "correct_answer": "chuẩn bị",
+        "option1": "chuẩn bị",
+        "option2": "ôn luyện",
+        "option3": "xem lại",
+        "option4": "nghiên cứu",
+        "audio_url": "audio/fillinblank_audio/fbl30.m4a"
+    },
+    {
+        "id": "c4c49a6f-30f2-411e-adc4-a26e7f358feb",
+        "question_text": "Cô ấy ___ đẹp bằng màu nước.",
+        "correct_answer": "vẽ tranh",
+        "option1": "sơn tranh",
+        "option2": "tô màu",
+        "option3": "vẽ đẹp",
+        "option4": "vẽ tranh",
+        "audio_url": "audio/fillinblank_audio/fbl17.m4a"
+    },
+    {
+        "id": "c862f02c-5370-44fc-b6b9-e78fc7520170",
+        "question_text": "Tối qua, ___ kể chuyện cổ tích, trong khi ___ nghe say mê.",
+        "correct_answer": "bà nội - các cháu nhỏ",
+        "option1": "bà ngoại - các cháu nhỏ",
+        "option2": "ông ngoại - cháu út",
+        "option3": "bà nội - các cháu nhỏ",
+        "option4": "dì và mẹ - con nít",
+        "audio_url": "audio/fillinblank_audio/fbl60.m4a"
+    },
+    {
+        "id": "c8fd70d9-00af-4aa2-a466-37fef5416e52",
+        "question_text": "Mẹ tôi ___ trong vườn sau nhà.",
+        "correct_answer": "trồng rau",
+        "option1": "trồng cây",
+        "option2": "trồng rau",
+        "option3": "chăm sóc",
+        "option4": "trồng cau",
+        "audio_url": "audio/fillinblank_audio/fbl6.m4a"
+    },
+    {
+        "id": "ca9505fa-cac9-4ed8-a83c-af05787163b0",
+        "question_text": "Tôi thường ___ mỗi tối.",
+        "correct_answer": "học bài",
+        "option1": "học bài",
+        "option2": "luyện nghe",
+        "option3": "ôn từ",
+        "option4": "đọc sách",
+        "audio_url": "audio/fillinblank_audio/fbl39.m4a"
+    },
+    {
+        "id": "cb8f6fa8-560b-440c-a518-9adf35486f5d",
+        "question_text": "Chiều đến, bà thường ___, trong khi cháu thì ___ trong sân.",
+        "correct_answer": "ngồi đan áo - chạy loanh quanh",
+        "option1": "ngồi đan áo - chạy loanh quanh",
+        "option2": "đọc kinh sách - chơi đồ chơi",
+        "option3": "ngồi thêu khăn - chạy loanh quanh",
+        "option4": "xem phim - dắt chó đi dạo",
+        "audio_url": "audio/fillinblank_audio/fbl47.m4a"
+    },
+    {
+        "id": "d2965d9b-dc90-488b-af13-e32cbb261940",
+        "question_text": "Khi bố đi công tác, mẹ sẽ ___ và ___ mọi việc trong nhà.",
+        "correct_answer": "lo cho con - quán xuyến",
+        "option1": "chăm sóc con - quán xuyến",
+        "option2": "chăm sóc con - dọn dẹp",
+        "option3": "lo cho con - quán xuyến",
+        "option4": "giữ nhà cửa - chăm lo",
+        "audio_url": "audio/fillinblank_audio/fbl55.m4a"
+    },
+    {
+        "id": "d3249c6a-d95e-4476-a9f0-130b2a27ab4f",
+        "question_text": "Bọn trẻ thường ___ mỗi giờ ra chơi.",
+        "correct_answer": "nô đùa",
+        "option1": "nô đùa",
+        "option2": "chơi đùa",
+        "option3": "chạy nhảy",
+        "option4": "la hét",
+        "audio_url": "audio/fillinblank_audio/fbl25.m4a"
+    },
+    {
+        "id": "d61586a0-2ad0-471f-bc3d-e6946aa9b2cd",
+        "question_text": "Anh ấy ___ công việc rất chăm chỉ.",
+        "correct_answer": "hoàn thành",
+        "option1": "làm việc",
+        "option2": "làm tốt",
+        "option3": "hoàn thành",
+        "option4": "làm thành",
+        "audio_url": "audio/fillinblank_audio/fbl5.m4a"
+    },
+    {
+        "id": "d8fc4491-355e-4df5-9ffa-303dd7766a60",
+        "question_text": "Trong phòng khách, ông đang ___, còn cháu thì ___.",
+        "correct_answer": "ngủ trưa - chơi đồ chơi",
+        "option1": "nghỉ trưa - chơi đồ chơi",
+        "option2": "xem ti vi - đọc truyện",
+        "option3": "ngủ trưa - chơi đồ chơi",
+        "option4": "ngồi ghế - tô màu",
+        "audio_url": "audio/fillinblank_audio/fbl58.m4a"
+    },
+    {
+        "id": "d9b89b40-cc7d-4ef6-bd25-6aab032a898e",
+        "question_text": "Trong nhà, ông ___ chiếc đàn , em ___ hát theo.",
+        "correct_answer": "gảy nhẹ - ngân nga",
+        "option1": "gảy nhẹ - ngân nga",
+        "option2": "chơi đàn - gật gù",
+        "option3": "gảy đàn - lắc lư",
+        "option4": "gảy chậm - lẩm nhẩm",
+        "audio_url": "audio/fillinblank_audio/fbl79.m4a"
+    },
+    {
+        "id": "dadae84b-87be-4963-aa7c-c7bb1060e8f5",
+        "question_text": "Bé Na ___ búp bê, bà ngoại ___ chiếc khăn len.",
+        "correct_answer": "chơi với - gấp lại",
+        "option1": "chơi với - gấp lại",
+        "option2": "ôm búp bê - cất đi",
+        "option3": "vuốt tóc - cầm khăn",
+        "option4": "vuốt ve - xếp khăn",
+        "audio_url": "audio/fillinblank_audio/fbl76.m4a"
+    },
+    {
+        "id": "dafd5ccf-c992-4515-91d6-81d027ce73e5",
+        "question_text": "Bữa trưa nay,___ nấu canh chua, còn ___ thì kho cá.",
+        "correct_answer": "mẹ tôi - bố tôi",
+        "option1": "mẹ tôi - em tôi",
+        "option2": "dì ba - cậu tư",
+        "option3": "mẹ tôi - bố tôi",
+        "option4": "chị cả - em út",
+        "audio_url": "audio/fillinblank_audio/fbl57.m4a"
+    },
+    {
+        "id": "dc369191-926a-42ee-a63b-d720d84a9794",
+        "question_text": "___ đang chải tóc, còn ___ thì đang soi gương.",
+        "correct_answer": "chị và mẹ - em gái út",
+        "option1": "chị và mẹ - em gái út",
+        "option2": "chị hai - mẹ tôi",
+        "option3": "mẹ và chị - em gái út",
+        "option4": "bà và mẹ - cháu gái",
+        "audio_url": "audio/fillinblank_audio/fbl56.m4a"
+    },
+    {
+        "id": "dd428110-5495-4a42-b6d8-973805b8fbed",
+        "question_text": "Khi khách đến chơi nhà, ___ chạy ra chào, còn bà thì ___ nước mời.",
+        "correct_answer": "em bé - pha trà nóng",
+        "option1": "em bé - pha trà nóng",
+        "option2": "cháu gái nhỏ- bưng nước ngọt",
+        "option3": "em nhỏ - pha trà nóng",
+        "option4": "bé trai - rót nước lọc",
+        "audio_url": "audio/fillinblank_audio/fbl44.m4a"
+    },
+    {
+        "id": "deef49f4-02ed-470c-ba3a-1211efd03d45",
+        "question_text": "Các bạn ___ kiểm tra vào thứ Hai.",
+        "correct_answer": "làm bài",
+        "option1": "làm bài",
+        "option2": "kiểm tra",
+        "option3": "làm kiểm tra",
+        "option4": "học bài",
+        "audio_url": "audio/fillinblank_audio/fbl19.m4a"
+    },
+    {
+        "id": "e0388901-2075-4cb9-bc7a-54c02a2f961a",
+        "question_text": "Dì tôi ___ bức ảnh cũ, ông tôi ___ nước mắt.",
+        "correct_answer": "lật xem - lau khẽ",
+        "option1": "lật xem - lau khẽ",
+        "option2": "nhìn lại - rưng rưng",
+        "option3": "xem ảnh - cúi đầu",
+        "option4": "xem kỹ - gật đầu",
+        "audio_url": "audio/fillinblank_audio/fbl74.m4a"
+    },
+    {
+        "id": "e0ade51a-e464-44bb-bbde-41da83e1156a",
+        "question_text": "Họ ___ xe buýt đến trường.",
+        "correct_answer": "đi bằng",
+        "option1": "đi bộ",
+        "option2": "đi bằng",
+        "option3": "đi xe",
+        "option4": "đi bằng",
+        "audio_url": "audio/fillinblank_audio/fbl4.m4a"
+    },
+    {
+        "id": "e5aba3a3-8afc-499b-be41-bbc97667f057",
+        "question_text": "Sau giờ học, ___ đi ăn vặt ngoài cổng, và ___ trò chuyện vui.",
+        "correct_answer": "các bạn nữ - các bạn nam",
+        "option1": "các bạn nữ - các bạn nam",
+        "option2": "một nhóm học sinh - các bạn nhỏ",
+        "option3": "nhóm bạn thân - bạn khác lớp",
+        "option4": "bạn lớp trên - bạn lớp mình",
+        "audio_url": "audio/fillinblank_audio/fbl90.m4a"
+    },
+    {
+        "id": "e993c266-9cd0-4d28-aa9d-e971c4709ca5",
+        "question_text": "Họ ___ nhà mới vào cuối năm nay.",
+        "correct_answer": "xây dựng",
+        "option1": "xây dựng",
+        "option2": "sửa chữa",
+        "option3": "thiết kế",
+        "option4": "tân trang",
+        "audio_url": "audio/fillinblank_audio/fbl20.m4a"
+    },
+    {
+        "id": "ea1b746e-1073-4bc6-9565-803f94e3fbb4",
+        "question_text": "Chúng tôi ___ để học bài nhóm.",
+        "correct_answer": "vào thư viện",
+        "option1": "vào thư viện",
+        "option2": "lên lớp học",
+        "option3": "tới phòng máy",
+        "option4": "qua hành lang",
+        "audio_url": "audio/fillinblank_audio/fbl23.m4a"
+    },
+    {
+        "id": "eb63eeda-9a62-4a36-9de2-9b8e45c5e7fe",
+        "question_text": "Cô út ___ chậu hoa trước hiên nhà, chú tôi ___ lối đi.",
+        "correct_answer": "đặt nhẹ - quét sạch",
+        "option1": "đặt nhẹ - quét sạch",
+        "option2": "đặt xuống - tưới cây",
+        "option3": "xê dịch - lau sàn",
+        "option4": "bê chậu - quét lá",
+        "audio_url": "audio/fillinblank_audio/fbl69.m4a"
+    },
+    {
+        "id": "ed7baf55-d7be-495a-8fe7-9ee23b554b54",
+        "question_text": "Anh ấy thường ___ vào mỗi sáng.",
+        "correct_answer": "rửa mặt",
+        "option1": "uống chè",
+        "option2": "ăn sáng",
+        "option3": "rửa mặt",
+        "option4": "đọc sách",
+        "audio_url": "audio/fillinblank_audio/fbl22.m4a"
+    },
+    {
+        "id": "f1b945d6-0346-489d-a97b-682a622e63fa",
+        "question_text": "Cô giáo đang ___ cho cả lớp.",
+        "correct_answer": "hướng dẫn",
+        "option1": "hướng dẫn",
+        "option2": "giảng bài",
+        "option3": "ra đề",
+        "option4": "chấm điểm",
+        "audio_url": "audio/fillinblank_audio/fbl24.m4a"
+    },
+    {
+        "id": "f2451f2c-df6c-4281-9af6-6a798c1ebd56",
+        "question_text": "Chúng tôi ___ về nhà mỗi tối.",
+        "correct_answer": "làm bài tập",
+        "option1": "làm xong",
+        "option2": "làm việc",
+        "option3": "làm bài",
+        "option4": "làm bài tập",
+        "audio_url": "audio/fillinblank_audio/fbl3.m4a"
+    },
+    {
+        "id": "f476ed3c-c3b5-4dc8-9ae2-273638636f1d",
+        "question_text": "Trước khi vào lớp, ___ nói chuyện nhỏ, ___ xếp hàng ngay ngắn.",
+        "correct_answer": "mấy bạn trẻ - cả lớp",
+        "option1": "mấy bạn trẻ - cả lớp",
+        "option2": "mấy bạn trẻ - phần lớn",
+        "option3": "bạn mới - nhóm bạn",
+        "option4": "vài học sinh - số còn lại",
+        "audio_url": "audio/fillinblank_audio/fbl86.m4a"
+    },
+    {
+        "id": "f5f9290d-3081-47b0-bdaa-fe8c269f2769",
+        "question_text": "Bạn ấy học ___ môn Toán.",
+        "correct_answer": "rất giỏi",
+        "option1": "rất giỏi",
+        "option2": "cực siêng",
+        "option3": "rất chăm",
+        "option4": "khá tốt",
+        "audio_url": "audio/fillinblank_audio/fbl35.m4a"
+    },
+    {
+        "id": "f6903aa4-ed9c-4f00-a0f8-f7b5db534186",
+        "question_text": "Khi thầy cho nhóm thuyết trình, ___ chuẩn bị phần mở đầu và ___ đảm nhận phần kết luận.",
+        "correct_answer": "bạn Nghĩa và Hưng - bạn Khoa",
+        "option1": "bạn Nghĩa và Hưng - bạn Khoa",
+        "option2": "bạn Nghĩa và Khoa - bạn Hưng",
+        "option3": "bạn Nghĩa và Hương - bạn Khoa",
+        "option4": "bạn lớp trưởng - bạn thư ký",
+        "audio_url": "audio/fillinblank_audio/fbl85.m4a"
+    },
+    {
+        "id": "f76c3205-2ccd-45ec-be2d-39b9ec4b01fb",
+        "question_text": "Buổi tối, ___ ngồi đọc sách, còn bố tôi thì ___ trong bếp.",
+        "correct_answer": "em gái nhỏ - nấu ăn tối",
+        "option1": "em gái nhỏ - nấu ăn tối",
+        "option2": "chị tôi - rửa bát đĩa",
+        "option3": "em gái nhỏ - nấu ăn tối",
+        "option4": "ông nội - nấu nước trà",
+        "audio_url": "audio/fillinblank_audio/fbl41.m4a"
+    },
+    {
+        "id": "f7807fba-993d-44ae-9795-d4c0baeb5873",
+        "question_text": "Mẹ tôi đang ___ trong bếp.",
+        "correct_answer": "nấu ăn",
+        "option1": "nấu ăn",
+        "option2": "chuẩn bị",
+        "option3": "làm cơm",
+        "option4": "rửa bát",
+        "audio_url": "audio/fillinblank_audio/fbl33.m4a"
+    },
+    {
+        "id": "fcc6df3d-36a7-4d19-85d9-6b56733e1886",
+        "question_text": "Sau bữa cơm, tôi ___ dọn dẹp chén đũa, em gái ___ nước trà.",
+        "correct_answer": "bắt đầu - rót thêm",
+        "option1": "bắt đầu - rót thêm",
+        "option2": "rửa bát - dọn ly",
+        "option3": "làm sạch - pha nước",
+        "option4": "giúp mẹ - lau bàn",
+        "audio_url": "audio/fillinblank_audio/fbl72.m4a"
+    },
+    {
+        "id": "fcdaf6b4-d92c-4b93-8f0e-77a5b524547d",
+        "question_text": "Ông ngoại tôi thường ___ vào sáng sớm, còn bà thì ___.",
+        "correct_answer": "đi bộ - nấu ăn sáng",
+        "option1": "tập thể dục - nấu ăn sáng",
+        "option2": "đi bộ nhanh - pha trà gừng",
+        "option3": "đi bộ - nấu ăn sáng",
+        "option4": "hít thở sâu - chuẩn bị đồ ăn",
+        "audio_url": "audio/fillinblank_audio/fbl51.m4a"
+    }
+]

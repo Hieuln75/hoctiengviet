@@ -1,0 +1,45 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+.pub-cache/
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/captures/
+
+# iOS/macOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/.symlinks/
+macos/Flutter/ephemeral/
+
+# Windows/Linux
+windows/Flutter/ephemeral/
+linux/Flutter/ephemeral/
+
+# Web
+web/.dart_tool/
+
+# Coverage
+coverage/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+*.log
+
+# VS Code
+.vscode/
+
+# Others
+.env
+*.lockx
